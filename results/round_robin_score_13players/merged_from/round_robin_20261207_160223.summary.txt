@@ -1,0 +1,69 @@
+Win rate of ROW player against COLUMN player (wins/games):
+
+              EMCTS         MCTS          RHEA          pMCTS         OEP           OSLA          TBETS         ACGAE:random  ACGAE:osla    
+EMCTS         -             31% (31/100)  33% (33/100)  13% (13/100)  42% (42/100)  42% (42/100)  5% (5/100)    16% (16/100)  5% (5/100)    
+MCTS          69% (69/100)  -             52% (52/100)  31% (31/100)  77% (77/100)  70% (70/100)  29% (29/100)  66% (66/100)  34% (34/100)  
+RHEA          67% (67/100)  48% (48/100)  -             38% (38/100)  62% (62/100)  69% (69/100)  38% (38/100)  58% (58/100)  38% (38/100)  
+pMCTS         87% (87/100)  69% (69/100)  62% (62/100)  -             86% (86/100)  91% (91/100)  36% (36/100)  89% (89/100)  17% (17/100)  
+OEP           58% (58/100)  23% (23/100)  38% (38/100)  14% (14/100)  -             52% (52/100)  15% (15/100)  18% (18/100)  7% (7/100)    
+OSLA          58% (58/100)  30% (30/100)  31% (31/100)  9% (9/100)    48% (48/100)  -             18% (18/100)  12% (12/100)  9% (9/100)    
+TBETS         95% (95/100)  71% (71/100)  62% (62/100)  64% (64/100)  85% (85/100)  82% (82/100)  -             59% (59/100)  46% (46/100)  
+ACGAE:random  84% (84/100)  34% (34/100)  42% (42/100)  11% (11/100)  82% (82/100)  88% (88/100)  41% (41/100)  -             3% (3/100)    
+ACGAE:osla    95% (95/100)  66% (66/100)  62% (62/100)  83% (83/100)  93% (93/100)  91% (91/100)  54% (54/100)  97% (97/100)  -             
+
+Overall (sorted by win rate):
+Player            Wins   Games    Win %   Avg score  Avg rounds
+ACGAE:osla         641     800    80.1%      7470.9        29.9
+TBETS              564     800    70.5%      6969.5        28.5
+pMCTS              537     800    67.1%      6282.6        28.9
+MCTS               428     800    53.5%      6434.2        30.0
+RHEA               418     800    52.2%      6905.9        29.7
+ACGAE:random       385     800    48.1%      5273.5        28.9
+OEP                225     800    28.1%      4701.5        29.6
+OSLA               215     800    26.9%      4435.2        29.5
+EMCTS              187     800    23.4%      4299.4        29.8
+
+Games, rounds (turns per game) and time per pair:
+Pair                             Games Avg rounds   Min   Max    Total   Time
+EMCTS vs MCTS                      100       30.7    12    31     3069   38m 57s
+EMCTS vs RHEA                      100       30.6     7    31     3062   45m 41s
+EMCTS vs pMCTS                     100       28.7    14    31     2867   2h 07m 16s
+EMCTS vs OEP                       100       30.4    14    31     3038   51m 10s
+EMCTS vs OSLA                      100       30.4    13    31     3041   26m 56s
+EMCTS vs TBETS                     100       28.6    16    31     2856   59m 45s
+EMCTS vs ACGAE:random              100       29.5    11    31     2948   19m 58s
+EMCTS vs ACGAE:osla                100       29.9     8    31     2990   24m 32s
+MCTS vs RHEA                       100       30.0    12    31     3004   31m 01s
+MCTS vs pMCTS                      100       29.5     7    31     2951   1h 30m 53s
+MCTS vs OEP                        100       30.4    14    31     3043   37m 53s
+MCTS vs OSLA                       100       29.8     9    31     2983   12m 58s
+MCTS vs TBETS                      100       28.9    10    31     2895   40m 38s
+MCTS vs ACGAE:random               100       29.9    11    31     2994   11m 57s
+MCTS vs ACGAE:osla                 100       30.4    14    31     3038   13m 37s
+RHEA vs pMCTS                      100       28.8     5    31     2880   1h 45m 53s
+RHEA vs OEP                        100       29.7     8    31     2970   46m 20s
+RHEA vs OSLA                       100       30.6    19    31     3055   25m 21s
+RHEA vs TBETS                      100       28.8     6    31     2876   52m 49s
+RHEA vs ACGAE:random               100       29.5    11    31     2954   18m 03s
+RHEA vs ACGAE:osla                 100       29.8     7    31     2979   21m 26s
+pMCTS vs OEP                       100       28.5    13    31     2847   2h 12m 42s
+pMCTS vs OSLA                      100       28.5     6    31     2846   1h 46m 31s
+pMCTS vs TBETS                     100       30.0    16    31     2999   1h 39m 52s
+pMCTS vs ACGAE:random              100       27.7    14    31     2772   1h 05m 58s
+pMCTS vs ACGAE:osla                100       29.9     4    31     2988   1h 08m 26s
+OEP vs OSLA                        100       29.5     9    31     2947   28m 14s
+OEP vs TBETS                       100       28.8    12    31     2884   1h 00m 28s
+OEP vs ACGAE:random                100       29.1     8    31     2912   24m 16s
+OEP vs ACGAE:osla                  100       30.5    10    31     3048   28m 10s
+OSLA vs TBETS                      100       28.2     9    31     2819   37m 35s
+OSLA vs ACGAE:random               100       29.1    13    31     2911   1m 53s
+OSLA vs ACGAE:osla                 100       30.2     4    31     3018   2m 19s
+TBETS vs ACGAE:random              100       26.5    10    31     2647   28m 47s
+TBETS vs ACGAE:osla                100       28.6     7    31     2855   32m 02s
+ACGAE:random vs ACGAE:osla         100       29.7    11    31     2974   2m 34s
+
+Total games: 3600, total rounds: 105960, avg rounds/game: 29.4
+
+Started:  2026-12-07 16:02:23
+Finished: 2026-12-07 18:15:06
+Total wall time: 2h 12m 43s (36 pairs, --jobs 36)

@@ -1,0 +1,953 @@
+**** Playing level with seed 1594154097660 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (1/100)
+Game seed: 1796693417313
+Agents random seed: 1796693417313
+Level seed: 1594154097660
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9022 points; #tech: 24, #cities: 3, production: 22
+Diplomacy - #wars: 20, #stars sent: 22
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6836 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 0, #stars sent: 61
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (2/100)
+Game seed: 1796693576947
+Agents random seed: 1796693576947
+Level seed: 1594154097660
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 10675 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 21, #stars sent: 20
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 3461 points; #tech: 13, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 81
+**** Playing level with seed 1590639480276 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (3/100)
+Game seed: 1796693649214
+Agents random seed: 1796693649214
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6799 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 5, #stars sent: 9
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1634 points; #tech: 5, #cities: 3, production: 10
+Diplomacy - #wars: 25, #stars sent: 64
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (4/100)
+Game seed: 1796693692688
+Agents random seed: 1796693692688
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7869 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 30, #stars sent: 24
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2157 points; #tech: 9, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+**** Playing level with seed 1590829617218 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (5/100)
+Game seed: 1796693724996
+Agents random seed: 1796693724996
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 7172 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 7
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1058 points; #tech: 3, #cities: 2, production: 3
+Diplomacy - #wars: 16, #stars sent: 53
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (6/100)
+Game seed: 1796693774201
+Agents random seed: 1796693774201
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 11640 points; #tech: 24, #cities: 5, production: 36
+Diplomacy - #wars: 21, #stars sent: 30
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 5143 points; #tech: 20, #cities: 1, production: 3
+Diplomacy - #wars: 0, #stars sent: 93
+**** Playing level with seed 1593989175941 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (7/100)
+Game seed: 1796693834953
+Agents random seed: 1796693834953
+Level seed: 1593989175941
+22; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6523 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 23
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 5187 points; #tech: 13, #cities: 4, production: 16
+Diplomacy - #wars: 7, #stars sent: 17
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (8/100)
+Game seed: 1796693869551
+Agents random seed: 1796693869551
+Level seed: 1593989175941
+19; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 5720 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 20
+ #2: Tribe IMPERIUS (OEPAgent): LOSS, 5219 points; #tech: 19, #cities: 3, production: 13
+Diplomacy - #wars: 11, #stars sent: 14
+**** Playing level with seed 1590986040103 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (9/100)
+Game seed: 1796693896855
+Agents random seed: 1796693896855
+Level seed: 1590986040103
+19; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6107 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 7
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 2729 points; #tech: 3, #cities: 4, production: 10
+Diplomacy - #wars: 10, #stars sent: 39
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (10/100)
+Game seed: 1796693938230
+Agents random seed: 1796693938230
+Level seed: 1590986040103
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9318 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 20, #stars sent: 63
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 5640 points; #tech: 21, #cities: 1, production: 6
+Diplomacy - #wars: 0, #stars sent: 70
+**** Playing level with seed 1593807983881 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (11/100)
+Game seed: 1796693985049
+Agents random seed: 1796693985049
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 7262 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 4, #stars sent: 22
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 3673 points; #tech: 14, #cities: 3, production: 12
+Diplomacy - #wars: 20, #stars sent: 43
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (12/100)
+Game seed: 1796694039480
+Agents random seed: 1796694039480
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9106 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 30, #stars sent: 96
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4782 points; #tech: 17, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 122
+**** Playing level with seed 1597849766004 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (13/100)
+Game seed: 1796694080774
+Agents random seed: 1796694080774
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8842 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 27, #stars sent: 122
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2688 points; #tech: 11, #cities: 1, production: 4
+Diplomacy - #wars: 1, #stars sent: 143
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (14/100)
+Game seed: 1796694117022
+Agents random seed: 1796694117022
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9590 points; #tech: 24, #cities: 2, production: 25
+Diplomacy - #wars: 24, #stars sent: 45
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 7724 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 2, #stars sent: 39
+**** Playing level with seed 1593614431600 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (15/100)
+Game seed: 1796694187617
+Agents random seed: 1796694187617
+Level seed: 1593614431600
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8027 points; #tech: 24, #cities: 2, production: 10
+Diplomacy - #wars: 23, #stars sent: 42
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7577 points; #tech: 24, #cities: 2, production: 8
+Diplomacy - #wars: 3, #stars sent: 27
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (16/100)
+Game seed: 1796694240312
+Agents random seed: 1796694240312
+Level seed: 1593614431600
+8; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 1505 points; #tech: 6, #cities: 2, production: 8
+Diplomacy - #wars: 7, #stars sent: 5
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 620 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 10
+**** Playing level with seed 1594710318123 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (17/100)
+Game seed: 1796694250577
+Agents random seed: 1796694250577
+Level seed: 1594710318123
+24; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 6058 points; #tech: 21, #cities: 5, production: 19
+Diplomacy - #wars: 12, #stars sent: 13
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1942 points; #tech: 10, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 42
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (18/100)
+Game seed: 1796694289507
+Agents random seed: 1796694289507
+Level seed: 1594710318123
+25; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 10116 points; #tech: 24, #cities: 5, production: 34
+Diplomacy - #wars: 23, #stars sent: 16
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 350 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 50
+**** Playing level with seed 1593358943629 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (19/100)
+Game seed: 1796694338074
+Agents random seed: 1796694338074
+Level seed: 1593358943629
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 7805 points; #tech: 24, #cities: 4, production: 14
+Diplomacy - #wars: 15, #stars sent: 45
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6793 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 28
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (20/100)
+Game seed: 1796694398110
+Agents random seed: 1796694398110
+Level seed: 1593358943629
+26; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7477 points; #tech: 22, #cities: 3, production: 15
+Diplomacy - #wars: 24, #stars sent: 7
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 1166 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 46
+**** Playing level with seed 1595377263536 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (21/100)
+Game seed: 1796694427639
+Agents random seed: 1796694427639
+Level seed: 1595377263536
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6778 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 23
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 2579 points; #tech: 13, #cities: 1, production: 5
+Diplomacy - #wars: 15, #stars sent: 34
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (22/100)
+Game seed: 1796694468900
+Agents random seed: 1796694468900
+Level seed: 1595377263536
+24; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9145 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 22, #stars sent: 20
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 951 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 51
+**** Playing level with seed 1598251660168 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (23/100)
+Game seed: 1796694503435
+Agents random seed: 1796694503435
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6790 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 15
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 2202 points; #tech: 6, #cities: 4, production: 5
+Diplomacy - #wars: 27, #stars sent: 57
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (24/100)
+Game seed: 1796694552511
+Agents random seed: 1796694552511
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9680 points; #tech: 24, #cities: 1, production: 14
+Diplomacy - #wars: 31, #stars sent: 85
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 3199 points; #tech: 12, #cities: 1, production: 4
+Diplomacy - #wars: 1, #stars sent: 129
+**** Playing level with seed 1592517521870 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (25/100)
+Game seed: 1796694591527
+Agents random seed: 1796694591527
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 5779 points; #tech: 23, #cities: 1, production: 5
+Diplomacy - #wars: 2, #stars sent: 69
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 4778 points; #tech: 20, #cities: 1, production: 2
+Diplomacy - #wars: 29, #stars sent: 73
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (26/100)
+Game seed: 1796694616070
+Agents random seed: 1796694616070
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7481 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 21, #stars sent: 21
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6044 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 2, #stars sent: 54
+**** Playing level with seed 1596490337592 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (27/100)
+Game seed: 1796694654835
+Agents random seed: 1796694654835
+Level seed: 1596490337592
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6794 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 29
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 4434 points; #tech: 17, #cities: 3, production: 12
+Diplomacy - #wars: 24, #stars sent: 29
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (28/100)
+Game seed: 1796694698359
+Agents random seed: 1796694698359
+Level seed: 1596490337592
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9866 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 29, #stars sent: 91
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4663 points; #tech: 16, #cities: 1, production: 5
+Diplomacy - #wars: 1, #stars sent: 133
+**** Playing level with seed 1596659473712 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (29/100)
+Game seed: 1796694740698
+Agents random seed: 1796694740698
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 6083 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 30, #stars sent: 48
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3417 points; #tech: 14, #cities: 1, production: 4
+Diplomacy - #wars: 2, #stars sent: 72
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (30/100)
+Game seed: 1796694764783
+Agents random seed: 1796694764783
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9176 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 25, #stars sent: 16
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 961 points; #tech: 4, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 61
+**** Playing level with seed 1598708184280 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (31/100)
+Game seed: 1796694801450
+Agents random seed: 1796694801450
+Level seed: 1598708184280
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 8407 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 2, #stars sent: 27
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 6518 points; #tech: 17, #cities: 4, production: 20
+Diplomacy - #wars: 10, #stars sent: 28
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (32/100)
+Game seed: 1796694848746
+Agents random seed: 1796694848746
+Level seed: 1598708184280
+25; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8511 points; #tech: 24, #cities: 3, production: 19
+Diplomacy - #wars: 17, #stars sent: 16
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 642 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 42
+**** Playing level with seed 1597433709108 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (33/100)
+Game seed: 1796694884561
+Agents random seed: 1796694884561
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9977 points; #tech: 24, #cities: 4, production: 32
+Diplomacy - #wars: 21, #stars sent: 27
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7542 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 32
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (34/100)
+Game seed: 1796694939895
+Agents random seed: 1796694939895
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7943 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 30, #stars sent: 53
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6038 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 1, #stars sent: 53
+**** Playing level with seed 1593710420615 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (35/100)
+Game seed: 1796694976224
+Agents random seed: 1796694976224
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8259 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 11, #stars sent: 24
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7895 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 0, #stars sent: 30
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (36/100)
+Game seed: 1796695017577
+Agents random seed: 1796695017577
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9033 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 27, #stars sent: 33
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 3336 points; #tech: 13, #cities: 1, production: 3
+Diplomacy - #wars: 1, #stars sent: 66
+**** Playing level with seed 1598112505319 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (37/100)
+Game seed: 1796695053076
+Agents random seed: 1796695053076
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 7217 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 4, #stars sent: 22
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1450 points; #tech: 7, #cities: 1, production: 2
+Diplomacy - #wars: 24, #stars sent: 50
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (38/100)
+Game seed: 1796695090336
+Agents random seed: 1796695090337
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9328 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 22, #stars sent: 43
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2623 points; #tech: 9, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 88
+**** Playing level with seed 1594443185525 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (39/100)
+Game seed: 1796695134380
+Agents random seed: 1796695134380
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 7111 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 26
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1447 points; #tech: 7, #cities: 1, production: 2
+Diplomacy - #wars: 27, #stars sent: 47
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (40/100)
+Game seed: 1796695167978
+Agents random seed: 1796695167978
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8326 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 10, #stars sent: 46
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 7526 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 2, #stars sent: 26
+**** Playing level with seed 1596965977037 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (41/100)
+Game seed: 1796695219882
+Agents random seed: 1796695219882
+Level seed: 1596965977037
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10520 points; #tech: 24, #cities: 2, production: 22
+Diplomacy - #wars: 21, #stars sent: 60
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1991 points; #tech: 8, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 116
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (42/100)
+Game seed: 1796695280541
+Agents random seed: 1796695280541
+Level seed: 1596965977037
+28; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8389 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 24, #stars sent: 34
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 5767 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 57
+**** Playing level with seed 1595058992003 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (43/100)
+Game seed: 1796695303046
+Agents random seed: 1796695303046
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9710 points; #tech: 24, #cities: 4, production: 23
+Diplomacy - #wars: 18, #stars sent: 25
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7491 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 2, #stars sent: 16
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (44/100)
+Game seed: 1796695356229
+Agents random seed: 1796695356229
+Level seed: 1595058992003
+27; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 10359 points; #tech: 24, #cities: 4, production: 30
+Diplomacy - #wars: 18, #stars sent: 24
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2861 points; #tech: 12, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 61
+**** Playing level with seed 1592099352364 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (45/100)
+Game seed: 1796695387993
+Agents random seed: 1796695387993
+Level seed: 1592099352364
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8355 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 22, #stars sent: 90
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7697 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 0, #stars sent: 52
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (46/100)
+Game seed: 1796695422143
+Agents random seed: 1796695422143
+Level seed: 1592099352364
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7166 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 25, #stars sent: 26
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6818 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 48
+**** Playing level with seed 1599259700227 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (47/100)
+Game seed: 1796695447037
+Agents random seed: 1796695447037
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9460 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 21, #stars sent: 20
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 4936 points; #tech: 19, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 46
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (48/100)
+Game seed: 1796695473204
+Agents random seed: 1796695473204
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7809 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 31, #stars sent: 59
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4669 points; #tech: 18, #cities: 1, production: 3
+Diplomacy - #wars: 2, #stars sent: 99
+**** Playing level with seed 1598422200341 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (49/100)
+Game seed: 1796695496213
+Agents random seed: 1796695496213
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9087 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 18, #stars sent: 22
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6805 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 40
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (50/100)
+Game seed: 1796695537856
+Agents random seed: 1796695537856
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8673 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 28, #stars sent: 93
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4042 points; #tech: 12, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 122
+**** Playing level with seed 1599978225659 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (51/100)
+Game seed: 1796695569373
+Agents random seed: 1796695569373
+Level seed: 1599978225659
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6834 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 6, #stars sent: 34
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1805 points; #tech: 6, #cities: 3, production: 8
+Diplomacy - #wars: 25, #stars sent: 75
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (52/100)
+Game seed: 1796695604054
+Agents random seed: 1796695604054
+Level seed: 1599978225659
+21; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9664 points; #tech: 24, #cities: 4, production: 27
+Diplomacy - #wars: 13, #stars sent: 24
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 41
+**** Playing level with seed 1597115785425 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (53/100)
+Game seed: 1796695634174
+Agents random seed: 1796695634174
+Level seed: 1597115785425
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8792 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 25, #stars sent: 67
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6859 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 74
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (54/100)
+Game seed: 1796695673579
+Agents random seed: 1796695673579
+Level seed: 1597115785425
+21; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8183 points; #tech: 24, #cities: 3, production: 15
+Diplomacy - #wars: 20, #stars sent: 8
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 632 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 32
+**** Playing level with seed 1593733794409 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (55/100)
+Game seed: 1796695691533
+Agents random seed: 1796695691533
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 11019 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 22, #stars sent: 24
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2215 points; #tech: 9, #cities: 1, production: 4
+Diplomacy - #wars: 1, #stars sent: 65
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (56/100)
+Game seed: 1796695734522
+Agents random seed: 1796695734522
+Level seed: 1593733794409
+23; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 4064 points; #tech: 16, #cities: 3, production: 12
+Diplomacy - #wars: 18, #stars sent: 9
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 644 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 34
+**** Playing level with seed 1599492182905 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (57/100)
+Game seed: 1796695752284
+Agents random seed: 1796695752284
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6803 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 4, #stars sent: 13
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 1255 points; #tech: 5, #cities: 1, production: 2
+Diplomacy - #wars: 29, #stars sent: 55
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (58/100)
+Game seed: 1796695782263
+Agents random seed: 1796695782263
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7803 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 27, #stars sent: 108
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6877 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 87
+**** Playing level with seed 1597117626767 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (59/100)
+Game seed: 1796695818236
+Agents random seed: 1796695818236
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6854 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 19
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 3704 points; #tech: 15, #cities: 2, production: 9
+Diplomacy - #wars: 17, #stars sent: 44
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (60/100)
+Game seed: 1796695862290
+Agents random seed: 1796695862290
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 6011 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 1, #stars sent: 51
+ #2: Tribe IMPERIUS (OEPAgent): LOSS, 4171 points; #tech: 19, #cities: 1, production: 5
+Diplomacy - #wars: 27, #stars sent: 41
+**** Playing level with seed 1597097101213 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (61/100)
+Game seed: 1796695886110
+Agents random seed: 1796695886110
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10030 points; #tech: 24, #cities: 3, production: 26
+Diplomacy - #wars: 21, #stars sent: 45
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 5898 points; #tech: 18, #cities: 1, production: 7
+Diplomacy - #wars: 3, #stars sent: 63
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (62/100)
+Game seed: 1796695937026
+Agents random seed: 1796695937026
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8276 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 29, #stars sent: 21
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2516 points; #tech: 9, #cities: 1, production: 3
+Diplomacy - #wars: 0, #stars sent: 61
+**** Playing level with seed 1598005411353 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (63/100)
+Game seed: 1796695963986
+Agents random seed: 1796695963986
+Level seed: 1598005411353
+24; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8063 points; #tech: 24, #cities: 2, production: 10
+Diplomacy - #wars: 19, #stars sent: 18
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1233 points; #tech: 7, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 33
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (64/100)
+Game seed: 1796695979692
+Agents random seed: 1796695979692
+Level seed: 1598005411353
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7033 points; #tech: 24, #cities: 3, production: 13
+Diplomacy - #wars: 15, #stars sent: 48
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6806 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 26
+**** Playing level with seed 1593630696162 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (65/100)
+Game seed: 1796696014318
+Agents random seed: 1796696014318
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10833 points; #tech: 24, #cities: 2, production: 24
+Diplomacy - #wars: 20, #stars sent: 88
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7655 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 1, #stars sent: 85
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (66/100)
+Game seed: 1796696069761
+Agents random seed: 1796696069761
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7933 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 30, #stars sent: 48
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2684 points; #tech: 9, #cities: 1, production: 5
+Diplomacy - #wars: 1, #stars sent: 74
+**** Playing level with seed 1599138276329 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (67/100)
+Game seed: 1796696091567
+Agents random seed: 1796696091567
+Level seed: 1599138276329
+27; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10268 points; #tech: 24, #cities: 4, production: 28
+Diplomacy - #wars: 17, #stars sent: 33
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 4369 points; #tech: 18, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 69
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (68/100)
+Game seed: 1796696127669
+Agents random seed: 1796696127669
+Level seed: 1599138276329
+31; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 8203 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 3, #stars sent: 48
+ #2: Tribe IMPERIUS (OEPAgent): LOSS, 3155 points; #tech: 13, #cities: 2, production: 7
+Diplomacy - #wars: 13, #stars sent: 65
+**** Playing level with seed 1590195867180 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (69/100)
+Game seed: 1796696154370
+Agents random seed: 1796696154370
+Level seed: 1590195867180
+29; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10039 points; #tech: 24, #cities: 4, production: 25
+Diplomacy - #wars: 22, #stars sent: 34
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1773 points; #tech: 9, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 73
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (70/100)
+Game seed: 1796696185063
+Agents random seed: 1796696185063
+Level seed: 1590195867180
+22; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9556 points; #tech: 24, #cities: 4, production: 22
+Diplomacy - #wars: 16, #stars sent: 21
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 1745 points; #tech: 6, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 45
+**** Playing level with seed 1591349642717 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (71/100)
+Game seed: 1796696210759
+Agents random seed: 1796696210759
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 8231 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 22, #stars sent: 56
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7541 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 3, #stars sent: 46
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (72/100)
+Game seed: 1796696239900
+Agents random seed: 1796696239900
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7426 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 18, #stars sent: 21
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 5983 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 28
+**** Playing level with seed 1598927030639 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (73/100)
+Game seed: 1796696270602
+Agents random seed: 1796696270602
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6810 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 35
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 6537 points; #tech: 22, #cities: 3, production: 13
+Diplomacy - #wars: 20, #stars sent: 27
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (74/100)
+Game seed: 1796696298253
+Agents random seed: 1796696298253
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7950 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 27, #stars sent: 50
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6843 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 53
+**** Playing level with seed 1599980247473 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (75/100)
+Game seed: 1796696320023
+Agents random seed: 1796696320023
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9142 points; #tech: 24, #cities: 4, production: 19
+Diplomacy - #wars: 27, #stars sent: 47
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3145 points; #tech: 13, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 90
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (76/100)
+Game seed: 1796696345173
+Agents random seed: 1796696345173
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7927 points; #tech: 24, #cities: 2, production: 10
+Diplomacy - #wars: 24, #stars sent: 62
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6839 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 44
+**** Playing level with seed 1595131778569 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (77/100)
+Game seed: 1796696377092
+Agents random seed: 1796696377092
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9342 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 24, #stars sent: 42
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6886 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 1, #stars sent: 76
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (78/100)
+Game seed: 1796696410401
+Agents random seed: 1796696410401
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9512 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 29, #stars sent: 77
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4014 points; #tech: 12, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 159
+**** Playing level with seed 1594736556275 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (79/100)
+Game seed: 1796696440436
+Agents random seed: 1796696440436
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10375 points; #tech: 24, #cities: 3, production: 22
+Diplomacy - #wars: 26, #stars sent: 50
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 4740 points; #tech: 18, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 115
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (80/100)
+Game seed: 1796696480385
+Agents random seed: 1796696480385
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9668 points; #tech: 24, #cities: 2, production: 21
+Diplomacy - #wars: 23, #stars sent: 93
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 7032 points; #tech: 24, #cities: 2, production: 8
+Diplomacy - #wars: 3, #stars sent: 67
+**** Playing level with seed 1597328940727 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (81/100)
+Game seed: 1796696515350
+Agents random seed: 1796696515350
+Level seed: 1597328940727
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 8009 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 0, #stars sent: 44
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 2981 points; #tech: 13, #cities: 2, production: 7
+Diplomacy - #wars: 6, #stars sent: 31
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (82/100)
+Game seed: 1796696550773
+Agents random seed: 1796696550773
+Level seed: 1597328940727
+15; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 7321 points; #tech: 24, #cities: 2, production: 9
+Diplomacy - #wars: 13, #stars sent: 6
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 533 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 23
+**** Playing level with seed 1592461905612 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (83/100)
+Game seed: 1796696562194
+Agents random seed: 1796696562194
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9849 points; #tech: 24, #cities: 4, production: 24
+Diplomacy - #wars: 29, #stars sent: 44
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2549 points; #tech: 11, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 89
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (84/100)
+Game seed: 1796696602052
+Agents random seed: 1796696602052
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 6022 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 32
+ #2: Tribe IMPERIUS (OEPAgent): LOSS, 3323 points; #tech: 15, #cities: 1, production: 4
+Diplomacy - #wars: 29, #stars sent: 48
+**** Playing level with seed 1591903895779 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (85/100)
+Game seed: 1796696628990
+Agents random seed: 1796696628990
+Level seed: 1591903895779
+17; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 6327 points; #tech: 23, #cities: 3, production: 10
+Diplomacy - #wars: 13, #stars sent: 2
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 331 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 31
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (86/100)
+Game seed: 1796696644476
+Agents random seed: 1796696644476
+Level seed: 1591903895779
+20; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 4635 points; #tech: 16, #cities: 4, production: 13
+Diplomacy - #wars: 8, #stars sent: 5
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 532 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 32
+**** Playing level with seed 1599685936912 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (87/100)
+Game seed: 1796696659363
+Agents random seed: 1796696659363
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6812 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 32
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 3123 points; #tech: 13, #cities: 2, production: 8
+Diplomacy - #wars: 23, #stars sent: 33
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (88/100)
+Game seed: 1796696689203
+Agents random seed: 1796696689203
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8563 points; #tech: 24, #cities: 1, production: 13
+Diplomacy - #wars: 30, #stars sent: 58
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 2366 points; #tech: 10, #cities: 1, production: 2
+Diplomacy - #wars: 1, #stars sent: 76
+**** Playing level with seed 1596757312789 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (89/100)
+Game seed: 1796696712064
+Agents random seed: 1796696712064
+Level seed: 1596757312789
+22; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 3466 points; #tech: 14, #cities: 3, production: 11
+Diplomacy - #wars: 9, #stars sent: 26
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2027 points; #tech: 9, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 27
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (90/100)
+Game seed: 1796696725850
+Agents random seed: 1796696725850
+Level seed: 1596757312789
+26; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8082 points; #tech: 24, #cities: 3, production: 13
+Diplomacy - #wars: 20, #stars sent: 62
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 5753 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 53
+**** Playing level with seed 1591936644513 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (91/100)
+Game seed: 1796696749786
+Agents random seed: 1796696749786
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 7752 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 30, #stars sent: 97
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 6851 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 2, #stars sent: 61
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (92/100)
+Game seed: 1796696775285
+Agents random seed: 1796696775285
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9029 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 27, #stars sent: 74
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 3382 points; #tech: 12, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 122
+**** Playing level with seed 1591087648004 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (93/100)
+Game seed: 1796696802707
+Agents random seed: 1796696802707
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 9085 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 28, #stars sent: 45
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3432 points; #tech: 14, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 67
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (94/100)
+Game seed: 1796696825305
+Agents random seed: 1796696825305
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 6523 points; #tech: 24, #cities: 2, production: 10
+Diplomacy - #wars: 28, #stars sent: 48
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 6024 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 49
+**** Playing level with seed 1599350180555 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (95/100)
+Game seed: 1796696847730
+Agents random seed: 1796696847730
+Level seed: 1599350180555
+31; Game Results: 
+ #1: Tribe XIN_XI (OEPAgent): WIN, 10815 points; #tech: 24, #cities: 4, production: 26
+Diplomacy - #wars: 17, #stars sent: 20
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 7903 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 78
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (96/100)
+Game seed: 1796696899827
+Agents random seed: 1796696899827
+Level seed: 1599350180555
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 8808 points; #tech: 24, #cities: 1, production: 18
+Diplomacy - #wars: 14, #stars sent: 38
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 8296 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 0, #stars sent: 31
+**** Playing level with seed 1590874505813 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (97/100)
+Game seed: 1796696935922
+Agents random seed: 1796696935922
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 7323 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 9, #stars sent: 38
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 5398 points; #tech: 22, #cities: 2, production: 7
+Diplomacy - #wars: 26, #stars sent: 58
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (98/100)
+Game seed: 1796696981201
+Agents random seed: 1796696981201
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 6830 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 35
+ #2: Tribe IMPERIUS (OEPAgent): LOSS, 3432 points; #tech: 16, #cities: 1, production: 4
+Diplomacy - #wars: 30, #stars sent: 52
+**** Playing level with seed 1598688054092 ****
+Playing with [0:OEP(XIN_XI), 1:EMCTS_VALUE(IMPERIUS)] (99/100)
+Game seed: 1796697006643
+Agents random seed: 1796697006643
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6832 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 6, #stars sent: 32
+ #2: Tribe XIN_XI (OEPAgent): LOSS, 5170 points; #tech: 22, #cities: 1, production: 5
+Diplomacy - #wars: 21, #stars sent: 45
+Playing with [1:EMCTS_VALUE(XIN_XI), 0:OEP(IMPERIUS)] (100/100)
+Game seed: 1796697041516
+Agents random seed: 1796697041516
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (OEPAgent): WIN, 9133 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 30, #stars sent: 58
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 3406 points; #tech: 11, #cities: 1, production: 6
+Diplomacy - #wars: 3, #stars sent: 101
+--------- RESULTS ---------
+[N:100];[%:75.00];[W:75];[S:7268.65];[T:20.75];[C:2.35];[P:14.27];[D:21.60];[R:43.25];[Player:0:OEP]
+[N:100];[%:25.00];[W:25];[S:4952.50];[T:17.64];[C:0.79];[P:4.30];[D:1.31];[R:54.55];[Player:1:EMCTS_VALUE]

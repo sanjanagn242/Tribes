@@ -1,0 +1,69 @@
+Win rate of ROW player against COLUMN player (wins/games):
+
+              EMCTS           MCTS            RHEA            pMCTS           OEP             OSLA            TBETS           ACGAE:random    ACGAE:osla      Random          EMCTS-Value     ACGAE:mixed     
+EMCTS         -                                                                                                                                               97% (97/100)    68% (68/100)    9% (9/100)      
+MCTS                          -                                                                                                                               100% (100/100)  94% (94/100)    47% (47/100)    
+RHEA                                          -                                                                                                               98% (98/100)    81% (81/100)    44% (44/100)    
+pMCTS                                                         -                                                                                               100% (100/100)  90% (90/100)    66% (66/100)    
+OEP                                                                           -                                                                               99% (99/100)    75% (75/100)    21% (21/100)    
+OSLA                                                                                          -                                                               99% (99/100)    81% (81/100)    9% (9/100)      
+TBETS                                                                                                         -                                               100% (100/100)  94% (94/100)    56% (56/100)    
+ACGAE:random                                                                                                                  -                               100% (100/100)  63% (63/100)    8% (8/100)      
+ACGAE:osla                                                                                                                                    -               100% (100/100)  94% (94/100)    85% (85/100)    
+Random        3% (3/100)      0% (0/100)      2% (2/100)      0% (0/100)      1% (1/100)      1% (1/100)      0% (0/100)      0% (0/100)      0% (0/100)      -               3% (3/100)      0% (0/100)      
+EMCTS-Value   32% (32/100)    6% (6/100)      19% (19/100)    10% (10/100)    25% (25/100)    19% (19/100)    6% (6/100)      37% (37/100)    6% (6/100)      97% (97/100)    -               10% (10/100)    
+ACGAE:mixed   91% (91/100)    53% (53/100)    56% (56/100)    34% (34/100)    79% (79/100)    91% (91/100)    44% (44/100)    92% (92/100)    15% (15/100)    100% (100/100)  90% (90/100)    -               
+
+Overall (sorted by win rate):
+Player            Wins   Games    Win %   Avg score  Avg rounds
+ACGAE:osla         279     300    93.0%      7520.6        29.8
+pMCTS              256     300    85.3%      6352.5        26.8
+TBETS              250     300    83.3%      6805.3        26.0
+MCTS               241     300    80.3%      7458.2        29.1
+RHEA               223     300    74.3%      7591.7        29.7
+ACGAE:mixed        745    1100    67.7%      5965.2        28.8
+OEP                195     300    65.0%      6151.6        29.0
+OSLA               189     300    63.0%      6267.8        29.6
+EMCTS              174     300    58.0%      5685.5        29.7
+ACGAE:random       171     300    57.0%      5326.6        30.9
+EMCTS-Value        267    1100    24.3%      3907.7        29.5
+Random              10    1100     0.9%      1958.0        29.6
+
+Games, rounds (turns per game) and time per pair:
+Pair                             Games Avg rounds   Min   Max    Total   Time
+EMCTS vs Random                    100       29.8    17    31     2978   32m 19s
+EMCTS vs EMCTS-Value               100       30.1    18    31     3005   1h 01m 14s
+EMCTS vs ACGAE:mixed               100       29.4    13    31     2939   19m 20s
+MCTS vs Random                     100       29.6    12    31     2957   12m 45s
+MCTS vs EMCTS-Value                100       29.7    11    31     2966   46m 07s
+MCTS vs ACGAE:mixed                100       28.1     7    31     2814   9m 43s
+RHEA vs Random                     100       30.4    19    31     3040   24m 58s
+RHEA vs EMCTS-Value                100       29.7    11    31     2971   58m 57s
+RHEA vs ACGAE:mixed                100       29.1     8    31     2908   13m 08s
+pMCTS vs Random                    100       27.9    14    31     2794   1h 39m 02s
+pMCTS vs EMCTS-Value               100       26.6     5    31     2655   2h 11m 13s
+pMCTS vs ACGAE:mixed               100       26.0     5    31     2600   57m 57s
+OEP vs Random                      100       29.2    13    31     2917   31m 58s
+OEP vs EMCTS-Value                 100       29.0     8    31     2901   1h 00m 52s
+OEP vs ACGAE:mixed                 100       28.9    10    31     2887   22m 27s
+OSLA vs Random                     100       29.8     8    31     2980   0m 12s
+OSLA vs EMCTS-Value                100       30.2    16    31     3022   39m 21s
+OSLA vs ACGAE:mixed                100       28.8     8    31     2884   2m 13s
+TBETS vs Random                    100       26.9     9    31     2685   35m 12s
+TBETS vs EMCTS-Value               100       26.4     4    31     2645   1h 04m 18s
+TBETS vs ACGAE:mixed               100       24.7     5    31     2472   23m 26s
+ACGAE:random vs Random             100       30.6    16    31     3065   1m 58s
+ACGAE:random vs EMCTS-Value        100       30.9    26    31     3095   35m 54s
+ACGAE:random vs ACGAE:mixed        100       31.0    31    31     3100   2m 38s
+ACGAE:osla vs Random               100       30.1     4    31     3008   2m 33s
+ACGAE:osla vs EMCTS-Value          100       30.1     6    31     3006   30m 58s
+ACGAE:osla vs ACGAE:mixed          100       29.3     4    31     2926   3m 11s
+Random vs EMCTS-Value              100       30.6    14    31     3061   48m 49s
+Random vs ACGAE:mixed              100       30.7    10    31     3069   2m 06s
+EMCTS-Value vs ACGAE:mixed         100       30.7     5    31     3074   31m 34s
+
+Total games: 3000, total rounds: 87424, avg rounds/game: 29.1
+
+Started:  2026-12-07 20:30:17
+Finished: 2026-12-07 22:41:30
+Total wall time: 2h 11m 13s (30 pairs, --jobs 30)

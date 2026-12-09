@@ -1,0 +1,953 @@
+**** Playing level with seed 1594154097660 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (1/100)
+Game seed: 1796754394528
+Agents random seed: 1796754394529
+Level seed: 1594154097660
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4990 points; #tech: 17, #cities: 2, production: 8
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 331 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 21
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (2/100)
+Game seed: 1796754497831
+Agents random seed: 1796754497831
+Level seed: 1594154097660
+20; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6595 points; #tech: 15, #cities: 2, production: 14
+Diplomacy - #wars: 9, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3364 points; #tech: 14, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 44
+**** Playing level with seed 1590639480276 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (3/100)
+Game seed: 1796754526482
+Agents random seed: 1796754526482
+Level seed: 1590639480276
+16; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5785 points; #tech: 16, #cities: 2, production: 10
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 345 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (4/100)
+Game seed: 1796754546896
+Agents random seed: 1796754546896
+Level seed: 1590639480276
+14; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5730 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 7, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 545 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+**** Playing level with seed 1590829617218 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (5/100)
+Game seed: 1796754563305
+Agents random seed: 1796754563305
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6485 points; #tech: 17, #cities: 1, production: 10
+Diplomacy - #wars: 30, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 549 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 59
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (6/100)
+Game seed: 1796754594253
+Agents random seed: 1796754594253
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6440 points; #tech: 15, #cities: 3, production: 15
+Diplomacy - #wars: 27, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 962 points; #tech: 4, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 97
+**** Playing level with seed 1593989175941 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (7/100)
+Game seed: 1796754622298
+Agents random seed: 1796754622298
+Level seed: 1593989175941
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6400 points; #tech: 17, #cities: 2, production: 13
+Diplomacy - #wars: 20, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 557 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (8/100)
+Game seed: 1796754652205
+Agents random seed: 1796754652205
+Level seed: 1593989175941
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6980 points; #tech: 18, #cities: 2, production: 13
+Diplomacy - #wars: 21, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 4699 points; #tech: 18, #cities: 1, production: 5
+Diplomacy - #wars: 2, #stars sent: 69
+**** Playing level with seed 1590986040103 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (9/100)
+Game seed: 1796754675871
+Agents random seed: 1796754675871
+Level seed: 1590986040103
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6170 points; #tech: 17, #cities: 1, production: 9
+Diplomacy - #wars: 29, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 552 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (10/100)
+Game seed: 1796754697763
+Agents random seed: 1796754697763
+Level seed: 1590986040103
+28; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6435 points; #tech: 15, #cities: 3, production: 15
+Diplomacy - #wars: 28, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 361 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 51
+**** Playing level with seed 1593807983881 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (11/100)
+Game seed: 1796754718547
+Agents random seed: 1796754718547
+Level seed: 1593807983881
+17; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6295 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 331 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (12/100)
+Game seed: 1796754731422
+Agents random seed: 1796754731422
+Level seed: 1593807983881
+21; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 7265 points; #tech: 15, #cities: 4, production: 24
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1989 points; #tech: 10, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+**** Playing level with seed 1597849766004 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (13/100)
+Game seed: 1796754745545
+Agents random seed: 1796754745545
+Level seed: 1597849766004
+18; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6340 points; #tech: 17, #cities: 3, production: 14
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 347 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 27
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (14/100)
+Game seed: 1796754759870
+Agents random seed: 1796754759870
+Level seed: 1597849766004
+22; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5790 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 18, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 571 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 61
+**** Playing level with seed 1593614431600 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (15/100)
+Game seed: 1796754777040
+Agents random seed: 1796754777040
+Level seed: 1593614431600
+11; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 3345 points; #tech: 11, #cities: 3, production: 14
+Diplomacy - #wars: 4, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 418 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 18
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (16/100)
+Game seed: 1796754788812
+Agents random seed: 1796754788812
+Level seed: 1593614431600
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 8990 points; #tech: 15, #cities: 4, production: 25
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3945 points; #tech: 11, #cities: 1, production: 8
+Diplomacy - #wars: 0, #stars sent: 75
+**** Playing level with seed 1594710318123 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (17/100)
+Game seed: 1796754816622
+Agents random seed: 1796754816622
+Level seed: 1594710318123
+20; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5755 points; #tech: 13, #cities: 4, production: 18
+Diplomacy - #wars: 18, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 343 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 33
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (18/100)
+Game seed: 1796754832568
+Agents random seed: 1796754832568
+Level seed: 1594710318123
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6395 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 7, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 935 points; #tech: 5, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 80
+**** Playing level with seed 1593358943629 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (19/100)
+Game seed: 1796754859770
+Agents random seed: 1796754859770
+Level seed: 1593358943629
+19; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6680 points; #tech: 17, #cities: 3, production: 15
+Diplomacy - #wars: 17, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 351 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (20/100)
+Game seed: 1796754872586
+Agents random seed: 1796754872586
+Level seed: 1593358943629
+19; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6480 points; #tech: 15, #cities: 5, production: 19
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 672 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 42
+**** Playing level with seed 1595377263536 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (21/100)
+Game seed: 1796754888548
+Agents random seed: 1796754888548
+Level seed: 1595377263536
+23; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6640 points; #tech: 17, #cities: 3, production: 14
+Diplomacy - #wars: 18, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 349 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (22/100)
+Game seed: 1796754904642
+Agents random seed: 1796754904642
+Level seed: 1595377263536
+15; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5755 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 464 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 34
+**** Playing level with seed 1598251660168 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (23/100)
+Game seed: 1796754919527
+Agents random seed: 1796754919527
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 8270 points; #tech: 17, #cities: 3, production: 20
+Diplomacy - #wars: 26, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 537 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 52
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (24/100)
+Game seed: 1796754947349
+Agents random seed: 1796754947349
+Level seed: 1598251660168
+24; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 7915 points; #tech: 13, #cities: 5, production: 29
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 3369 points; #tech: 14, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+**** Playing level with seed 1592517521870 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (25/100)
+Game seed: 1796754967111
+Agents random seed: 1796754967111
+Level seed: 1592517521870
+15; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5995 points; #tech: 17, #cities: 2, production: 10
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 345 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (26/100)
+Game seed: 1796754980151
+Agents random seed: 1796754980151
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6160 points; #tech: 15, #cities: 1, production: 8
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1908 points; #tech: 9, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 83
+**** Playing level with seed 1596490337592 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (27/100)
+Game seed: 1796755002920
+Agents random seed: 1796755002920
+Level seed: 1596490337592
+18; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6010 points; #tech: 17, #cities: 2, production: 10
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 351 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (28/100)
+Game seed: 1796755018975
+Agents random seed: 1796755018975
+Level seed: 1596490337592
+17; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6150 points; #tech: 12, #cities: 4, production: 21
+Diplomacy - #wars: 9, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 447 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 37
+**** Playing level with seed 1596659473712 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (29/100)
+Game seed: 1796755032345
+Agents random seed: 1796755032345
+Level seed: 1596659473712
+23; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6430 points; #tech: 16, #cities: 3, production: 16
+Diplomacy - #wars: 20, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 41
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (30/100)
+Game seed: 1796755070092
+Agents random seed: 1796755070092
+Level seed: 1596659473712
+17; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5040 points; #tech: 14, #cities: 3, production: 15
+Diplomacy - #wars: 14, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 337 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 37
+**** Playing level with seed 1598708184280 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (31/100)
+Game seed: 1796755081188
+Agents random seed: 1796755081188
+Level seed: 1598708184280
+20; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6310 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 17, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 353 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 33
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (32/100)
+Game seed: 1796755090264
+Agents random seed: 1796755090264
+Level seed: 1598708184280
+17; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6065 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 543 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 43
+**** Playing level with seed 1597433709108 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (33/100)
+Game seed: 1796755101140
+Agents random seed: 1796755101140
+Level seed: 1597433709108
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4995 points; #tech: 17, #cities: 2, production: 8
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 339 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 19
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (34/100)
+Game seed: 1796755110096
+Agents random seed: 1796755110096
+Level seed: 1597433709108
+22; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6365 points; #tech: 14, #cities: 3, production: 18
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 962 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 42
+**** Playing level with seed 1593710420615 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (35/100)
+Game seed: 1796755124172
+Agents random seed: 1796755124172
+Level seed: 1593710420615
+17; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6425 points; #tech: 17, #cities: 3, production: 15
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 337 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 27
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (36/100)
+Game seed: 1796755173069
+Agents random seed: 1796755173069
+Level seed: 1593710420615
+15; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5475 points; #tech: 15, #cities: 2, production: 11
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 438 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 28
+**** Playing level with seed 1598112505319 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (37/100)
+Game seed: 1796755182377
+Agents random seed: 1796755182377
+Level seed: 1598112505319
+17; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6005 points; #tech: 17, #cities: 2, production: 10
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (38/100)
+Game seed: 1796755194936
+Agents random seed: 1796755194936
+Level seed: 1598112505319
+17; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6075 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 9, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 569 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+**** Playing level with seed 1594443185525 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (39/100)
+Game seed: 1796755210375
+Agents random seed: 1796755210375
+Level seed: 1594443185525
+20; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6855 points; #tech: 17, #cities: 3, production: 16
+Diplomacy - #wars: 14, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (40/100)
+Game seed: 1796755225534
+Agents random seed: 1796755225534
+Level seed: 1594443185525
+23; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6120 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 21, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 484 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 74
+**** Playing level with seed 1596965977037 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (41/100)
+Game seed: 1796755243910
+Agents random seed: 1796755243910
+Level seed: 1596965977037
+13; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4790 points; #tech: 16, #cities: 2, production: 8
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 21
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (42/100)
+Game seed: 1796755251917
+Agents random seed: 1796755251917
+Level seed: 1596965977037
+17; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6060 points; #tech: 14, #cities: 3, production: 17
+Diplomacy - #wars: 7, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 435 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 35
+**** Playing level with seed 1595058992003 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (43/100)
+Game seed: 1796755269536
+Agents random seed: 1796755269536
+Level seed: 1595058992003
+18; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6655 points; #tech: 17, #cities: 3, production: 15
+Diplomacy - #wars: 16, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 446 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 26
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (44/100)
+Game seed: 1796755281877
+Agents random seed: 1796755281877
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 8030 points; #tech: 17, #cities: 4, production: 22
+Diplomacy - #wars: 21, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2102 points; #tech: 9, #cities: 1, production: 5
+Diplomacy - #wars: 2, #stars sent: 82
+**** Playing level with seed 1592099352364 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (45/100)
+Game seed: 1796755303112
+Agents random seed: 1796755303112
+Level seed: 1592099352364
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4970 points; #tech: 17, #cities: 2, production: 8
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 339 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 19
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (46/100)
+Game seed: 1796755311999
+Agents random seed: 1796755311999
+Level seed: 1592099352364
+23; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5960 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 6, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2151 points; #tech: 10, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 41
+**** Playing level with seed 1599259700227 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (47/100)
+Game seed: 1796755330760
+Agents random seed: 1796755330760
+Level seed: 1599259700227
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4610 points; #tech: 17, #cities: 2, production: 7
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 339 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 19
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (48/100)
+Game seed: 1796755337971
+Agents random seed: 1796755337971
+Level seed: 1599259700227
+14; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5770 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 543 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 33
+**** Playing level with seed 1598422200341 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (49/100)
+Game seed: 1796755345833
+Agents random seed: 1796755345833
+Level seed: 1598422200341
+21; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 7665 points; #tech: 17, #cities: 4, production: 21
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 345 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 35
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (50/100)
+Game seed: 1796755356728
+Agents random seed: 1796755356728
+Level seed: 1598422200341
+26; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 7305 points; #tech: 15, #cities: 5, production: 23
+Diplomacy - #wars: 9, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 577 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 57
+**** Playing level with seed 1599978225659 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (51/100)
+Game seed: 1796755371042
+Agents random seed: 1796755371042
+Level seed: 1599978225659
+24; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 7945 points; #tech: 17, #cities: 4, production: 22
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 542 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 32
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (52/100)
+Game seed: 1796755380441
+Agents random seed: 1796755380441
+Level seed: 1599978225659
+15; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6210 points; #tech: 14, #cities: 3, production: 18
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 345 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+**** Playing level with seed 1597115785425 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (53/100)
+Game seed: 1796755390701
+Agents random seed: 1796755390701
+Level seed: 1597115785425
+19; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6315 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 351 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (54/100)
+Game seed: 1796755402376
+Agents random seed: 1796755402376
+Level seed: 1597115785425
+30; Game Results: 
+ #1: Tribe IMPERIUS (EMCTSAgent): WIN, 6525 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 15
+ #2: Tribe XIN_XI (ActorCriticGAEPlayer): LOSS, 6160 points; #tech: 14, #cities: 3, production: 16
+Diplomacy - #wars: 5, #stars sent: 0
+**** Playing level with seed 1593733794409 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (55/100)
+Game seed: 1796755432262
+Agents random seed: 1796755432262
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe XIN_XI (EMCTSAgent): WIN, 7216 points; #tech: 22, #cities: 1, production: 8
+Diplomacy - #wars: 0, #stars sent: 71
+ #2: Tribe IMPERIUS (ActorCriticGAEPlayer): LOSS, 6980 points; #tech: 17, #cities: 2, production: 14
+Diplomacy - #wars: 19, #stars sent: 0
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (56/100)
+Game seed: 1796755453097
+Agents random seed: 1796755453097
+Level seed: 1593733794409
+16; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 7150 points; #tech: 13, #cities: 4, production: 24
+Diplomacy - #wars: 8, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 565 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 35
+**** Playing level with seed 1599492182905 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (57/100)
+Game seed: 1796755467603
+Agents random seed: 1796755467603
+Level seed: 1599492182905
+13; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5085 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 5, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 739 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 19
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (58/100)
+Game seed: 1796755480113
+Agents random seed: 1796755480113
+Level seed: 1599492182905
+22; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6720 points; #tech: 15, #cities: 4, production: 20
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 476 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 56
+**** Playing level with seed 1597117626767 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (59/100)
+Game seed: 1796755500576
+Agents random seed: 1796755500576
+Level seed: 1597117626767
+16; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6290 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 345 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (60/100)
+Game seed: 1796755510328
+Agents random seed: 1796755510328
+Level seed: 1597117626767
+20; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5765 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 3, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 2039 points; #tech: 9, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 9
+**** Playing level with seed 1597097101213 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (61/100)
+Game seed: 1796755522736
+Agents random seed: 1796755522736
+Level seed: 1597097101213
+19; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6630 points; #tech: 17, #cities: 2, production: 12
+Diplomacy - #wars: 18, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 341 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 31
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (62/100)
+Game seed: 1796755533760
+Agents random seed: 1796755533760
+Level seed: 1597097101213
+16; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5450 points; #tech: 13, #cities: 3, production: 16
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 569 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 39
+**** Playing level with seed 1598005411353 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (63/100)
+Game seed: 1796755544508
+Agents random seed: 1796755544508
+Level seed: 1598005411353
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 8150 points; #tech: 17, #cities: 3, production: 19
+Diplomacy - #wars: 5, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 7559 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 1, #stars sent: 34
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (64/100)
+Game seed: 1796755577346
+Agents random seed: 1796755577346
+Level seed: 1598005411353
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6550 points; #tech: 15, #cities: 3, production: 17
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1048 points; #tech: 2, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 48
+**** Playing level with seed 1593630696162 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (65/100)
+Game seed: 1796755606405
+Agents random seed: 1796755606405
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 7155 points; #tech: 20, #cities: 1, production: 9
+Diplomacy - #wars: 25, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 557 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (66/100)
+Game seed: 1796755623501
+Agents random seed: 1796755623501
+Level seed: 1593630696162
+23; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 7480 points; #tech: 15, #cities: 4, production: 24
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1290 points; #tech: 7, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 60
+**** Playing level with seed 1599138276329 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (67/100)
+Game seed: 1796755638392
+Agents random seed: 1796755638392
+Level seed: 1599138276329
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 7945 points; #tech: 17, #cities: 2, production: 16
+Diplomacy - #wars: 9, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4784 points; #tech: 14, #cities: 1, production: 7
+Diplomacy - #wars: 0, #stars sent: 89
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (68/100)
+Game seed: 1796755663531
+Agents random seed: 1796755663531
+Level seed: 1599138276329
+18; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6360 points; #tech: 15, #cities: 3, production: 17
+Diplomacy - #wars: 14, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 559 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 49
+**** Playing level with seed 1590195867180 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (69/100)
+Game seed: 1796755676021
+Agents random seed: 1796755676021
+Level seed: 1590195867180
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6505 points; #tech: 17, #cities: 2, production: 13
+Diplomacy - #wars: 28, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 557 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (70/100)
+Game seed: 1796755694048
+Agents random seed: 1796755694048
+Level seed: 1590195867180
+28; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 9125 points; #tech: 15, #cities: 4, production: 25
+Diplomacy - #wars: 17, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 712 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 82
+**** Playing level with seed 1591349642717 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (71/100)
+Game seed: 1796755710452
+Agents random seed: 1796755710452
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 7160 points; #tech: 17, #cities: 3, production: 16
+Diplomacy - #wars: 20, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 4277 points; #tech: 14, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 77
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (72/100)
+Game seed: 1796755730560
+Agents random seed: 1796755730560
+Level seed: 1591349642717
+18; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6085 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 8, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 561 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 41
+**** Playing level with seed 1598927030639 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (73/100)
+Game seed: 1796755743289
+Agents random seed: 1796755743289
+Level seed: 1598927030639
+25; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6410 points; #tech: 17, #cities: 2, production: 13
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 781 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 61
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (74/100)
+Game seed: 1796755759333
+Agents random seed: 1796755759333
+Level seed: 1598927030639
+21; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6855 points; #tech: 15, #cities: 3, production: 18
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 575 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 55
+**** Playing level with seed 1599980247473 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (75/100)
+Game seed: 1796755776345
+Agents random seed: 1796755776345
+Level seed: 1599980247473
+20; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6300 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 343 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 33
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (76/100)
+Game seed: 1796755786862
+Agents random seed: 1796755786862
+Level seed: 1599980247473
+20; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6105 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 16, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 567 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 57
+**** Playing level with seed 1595131778569 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (77/100)
+Game seed: 1796755798902
+Agents random seed: 1796755798902
+Level seed: 1595131778569
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5585 points; #tech: 17, #cities: 2, production: 10
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 331 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 21
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (78/100)
+Game seed: 1796755806472
+Agents random seed: 1796755806472
+Level seed: 1595131778569
+15; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5770 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 442 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 42
+**** Playing level with seed 1594736556275 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (79/100)
+Game seed: 1796755816381
+Agents random seed: 1796755816381
+Level seed: 1594736556275
+19; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6005 points; #tech: 17, #cities: 2, production: 10
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 545 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 25
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (80/100)
+Game seed: 1796755824788
+Agents random seed: 1796755824788
+Level seed: 1594736556275
+23; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6125 points; #tech: 15, #cities: 3, production: 16
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 573 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 53
+**** Playing level with seed 1597328940727 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (81/100)
+Game seed: 1796755840134
+Agents random seed: 1796755840134
+Level seed: 1597328940727
+13; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4800 points; #tech: 16, #cities: 2, production: 8
+Diplomacy - #wars: 12, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 331 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 21
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (82/100)
+Game seed: 1796755846659
+Agents random seed: 1796755846659
+Level seed: 1597328940727
+18; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5725 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 13, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 365 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 35
+**** Playing level with seed 1592461905612 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (83/100)
+Game seed: 1796755859153
+Agents random seed: 1796755859153
+Level seed: 1592461905612
+12; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 4620 points; #tech: 17, #cities: 2, production: 7
+Diplomacy - #wars: 10, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 330 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 20
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (84/100)
+Game seed: 1796755868122
+Agents random seed: 1796755868122
+Level seed: 1592461905612
+18; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6350 points; #tech: 15, #cities: 3, production: 16
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 462 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 52
+**** Playing level with seed 1591903895779 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (85/100)
+Game seed: 1796755881457
+Agents random seed: 1796755881457
+Level seed: 1591903895779
+19; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6345 points; #tech: 17, #cities: 3, production: 13
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 349 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 29
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (86/100)
+Game seed: 1796755895529
+Agents random seed: 1796755895530
+Level seed: 1591903895779
+12; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5135 points; #tech: 13, #cities: 3, production: 15
+Diplomacy - #wars: 6, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 529 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 29
+**** Playing level with seed 1599685936912 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (87/100)
+Game seed: 1796755907077
+Agents random seed: 1796755907077
+Level seed: 1599685936912
+22; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6305 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 21, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 349 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (88/100)
+Game seed: 1796755922549
+Agents random seed: 1796755922549
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5670 points; #tech: 15, #cities: 1, production: 8
+Diplomacy - #wars: 5, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 1383 points; #tech: 4, #cities: 1, production: 5
+Diplomacy - #wars: 0, #stars sent: 73
+**** Playing level with seed 1596757312789 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (89/100)
+Game seed: 1796755965239
+Agents random seed: 1796755965239
+Level seed: 1596757312789
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 5835 points; #tech: 17, #cities: 1, production: 8
+Diplomacy - #wars: 29, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 557 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (90/100)
+Game seed: 1796755981133
+Agents random seed: 1796755981133
+Level seed: 1596757312789
+14; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5445 points; #tech: 15, #cities: 2, production: 11
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 446 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 36
+**** Playing level with seed 1591936644513 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (91/100)
+Game seed: 1796755990812
+Agents random seed: 1796755990812
+Level seed: 1591936644513
+22; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6340 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 21, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 349 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 39
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (92/100)
+Game seed: 1796756005155
+Agents random seed: 1796756005155
+Level seed: 1591936644513
+27; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6255 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 18, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 4389 points; #tech: 18, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 54
+**** Playing level with seed 1591087648004 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (93/100)
+Game seed: 1796756024757
+Agents random seed: 1796756024757
+Level seed: 1591087648004
+23; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6355 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 16, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 348 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 38
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (94/100)
+Game seed: 1796756039606
+Agents random seed: 1796756039606
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 10860 points; #tech: 15, #cities: 4, production: 25
+Diplomacy - #wars: 20, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 860 points; #tech: 4, #cities: 1, production: 4
+Diplomacy - #wars: 0, #stars sent: 95
+**** Playing level with seed 1599350180555 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (95/100)
+Game seed: 1796756060590
+Agents random seed: 1796756060590
+Level seed: 1599350180555
+6; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 1040 points; #tech: 4, #cities: 2, production: 6
+Diplomacy - #wars: 6, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 319 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 9
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (96/100)
+Game seed: 1796756064192
+Agents random seed: 1796756064192
+Level seed: 1599350180555
+13; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 5750 points; #tech: 15, #cities: 2, production: 12
+Diplomacy - #wars: 11, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 442 points; #tech: 3, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 32
+**** Playing level with seed 1590874505813 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (97/100)
+Game seed: 1796756073373
+Agents random seed: 1796756073373
+Level seed: 1590874505813
+17; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6285 points; #tech: 17, #cities: 2, production: 11
+Diplomacy - #wars: 17, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 349 points; #tech: 2, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 29
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (98/100)
+Game seed: 1796756083412
+Agents random seed: 1796756083412
+Level seed: 1590874505813
+22; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6630 points; #tech: 15, #cities: 3, production: 16
+Diplomacy - #wars: 14, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 985 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 55
+**** Playing level with seed 1598688054092 ****
+Playing with [0:EMCTS_VALUE(XIN_XI), 1:AC_GAE_SP(IMPERIUS)] (99/100)
+Game seed: 1796756094869
+Agents random seed: 1796756094869
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (ActorCriticGAEPlayer): WIN, 6165 points; #tech: 17, #cities: 1, production: 9
+Diplomacy - #wars: 17, #stars sent: 0
+ #2: Tribe XIN_XI (EMCTSAgent): LOSS, 557 points; #tech: 2, #cities: 1, production: 2
+Diplomacy - #wars: 0, #stars sent: 57
+Playing with [1:AC_GAE_SP(XIN_XI), 0:EMCTS_VALUE(IMPERIUS)] (100/100)
+Game seed: 1796756115087
+Agents random seed: 1796756115087
+Level seed: 1598688054092
+20; Game Results: 
+ #1: Tribe XIN_XI (ActorCriticGAEPlayer): WIN, 6115 points; #tech: 15, #cities: 2, production: 13
+Diplomacy - #wars: 15, #stars sent: 0
+ #2: Tribe IMPERIUS (EMCTSAgent): LOSS, 563 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 53
+--------- RESULTS ---------
+[N:100];[%:98.00];[W:98];[S:6286.10];[T:15.65];[C:2.53];[P:14.05];[D:13.91];[R:0.00];[Player:1:AC_GAE_SP]
+[N:100];[%:2.00];[W:2];[S:1033.16];[T:4.65];[C:0.21];[P:0.90];[D:0.12];[R:42.76];[Player:0:EMCTS_VALUE]

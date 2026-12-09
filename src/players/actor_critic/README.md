@@ -12,7 +12,7 @@ The work is split between two places:
 - **Java** (this package) **acts and records**: it plays games with the current policy and writes trajectories to disk.
 - **Python** (which you write) **learns**: it computes returns and advantages, updates the actor and the critic, and exports the new policy.
 
-Every function is an empty stub marked `TODO`. Non-void stubs throw `UnsupportedOperationException`, so you'll know straight away if you call one before writing it. For the MCTS-with-priors version, see [`players.actor_critic_mcts`](../actor_critic_mcts/README.md).
+Every function is an empty stub marked `TODO`. Non-void stubs throw `UnsupportedOperationException`, so you'll know straight away if you call one before writing it.
 
 ## Layout
 

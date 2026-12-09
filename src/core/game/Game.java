@@ -516,6 +516,9 @@ public class Game {
         return results;
     }
 
+    /** The game's current tick (turn number); after run() returns, the tick at which the game ended. */
+    public int getTick() { return gs.getTick(); }
+
     /**
      * Returns the current scores of all players.
      * @return the current scores of all players.

@@ -7,6 +7,8 @@ import utils.ElapsedCpuTimer;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Random;
 
 /**
@@ -41,10 +43,26 @@ public class ActorCriticGAEPlayer extends Agent {
         }
     }
 
+    /**
+     * One Python server per checkpoint per JVM, shared by every ACGAEPlayer. Run/Tournament create a new player for
+     * every game, and the server (a JAX process, ~450 MB) is only closed by a shutdown hook, so starting one per
+     * player leaked a process per game until the job ran out of memory. PythonPolicy.policy() is synchronized.
+     */
+    private static final Map<String, PythonPolicy> SERVERS = new HashMap<>();
+
+    private static synchronized PythonPolicy server(String checkpoint) throws IOException {
+        PythonPolicy p = SERVERS.get(checkpoint);
+        if (p == null) {
+            p = new PythonPolicy(checkpoint);
+            SERVERS.put(checkpoint, p);
+        }
+        return p;
+    }
+
     private void start(int numTribes) throws IOException {
         if (params.MODEL_PATH == null)
             throw new IllegalStateException("ACGAE needs a checkpoint: -Dtribes.acgae.model=<run dir>/latest.pkl");
-        policy = new PythonPolicy(params.MODEL_PATH);
+        policy = server(params.MODEL_PATH);
         features = Features.forTribes(numTribes);
         if (features.obsDim != policy.obsDim || features.actDim != policy.actDim)
             throw new IllegalStateException("checkpoint was trained on a " + policy.boardSize + "x" + policy.boardSize

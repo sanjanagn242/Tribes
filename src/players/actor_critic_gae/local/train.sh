@@ -13,7 +13,7 @@
 #   nohup src/players/actor_critic_gae/local/train.sh gae --set lam=0.95 > /dev/null 2>&1 &
 #
 # train.py options: --set KEY=VALUE ... (keys of python/config.yaml), --iterations, --log_every,
-#   --eval_every, --eval_games, --seed, --init <ckpt.pkl>, --no_plot   (python train.py --help)
+#   --eval_every, --eval_games, --eval_seed, --seed, --init <ckpt.pkl>, --no_plot   (python train.py --help)
 #
 # Environment:
 #   PYTHON      Python with jax, flax, optax, pyyaml, matplotlib
@@ -22,14 +22,21 @@
 #   JAVA_HEAP   heap of the Java game process        (default 2g)
 #   OVERWRITE=1 replace an existing run with the same name
 #   QUICK_TEST=1 tiny run: 4 iterations of 2 games, eval on 4 games
+#   KEEP_ALL=1  keep classes/, python/ and every ac_XXXXXX.pkl after a successful run (see below)
 #
 # Output, in $RUNS_DIR/<run_name>/:
 #   classes/ python/   frozen copies of the Java classes and Python code this run uses
 #   config.yaml        the config and training settings
-#   metrics.csv        actor/critic loss, entropy, value/return means, |TD error|, train W/D/L, decisions/game
-#   eval.csv           greedy policy vs random: win/draw/loss rates
-#   ac_XXXXXX.pkl, latest.pkl    checkpoints ({"params": {"theta", "phi"}, "config", ...})
-#   train.log, metrics.png
+#   run_info.json      host, Slurm ids, git commit, start/end, status (completed/crashed/diverged/killed), crash details
+#   metrics.csv        per-iteration diagnostics (python/train.py METRIC_DOC), eval.csv / eval_games.csv /
+#                      eval_actions.csv (greedy + sampled evals), replays/, crash.json + crash_params.pkl after a crash
+#   ac_XXXXXX.pkl, latest.pkl    checkpoints ({"params": {"theta", "phi"}, "config", ...}); ac_000000.pkl = untrained
+#   train.log, java.err, metrics.png
+# Exit status: python/train.py's (0 completed, 1 crashed, 3 diverged, 143 killed).
+# When training succeeds, classes/, python/ and the ac_XXXXXX.pkl checkpoints but ac_000000.pkl are deleted (unless KEEP_ALL=1), leaving
+# config.yaml, metrics.csv, eval.csv, metrics.png, train.log and latest.pkl (= the final checkpoint; eval_vs.sh uses
+# only that). This keeps scratch under its file-count quota: classes/ alone is ~400 files per run.
+# A failed run keeps everything, for debugging.
 
 set -euo pipefail
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -74,4 +81,11 @@ rm -rf "$RUN_DIR/python/__pycache__"
 "$PYTHON" -u "$RUN_DIR/python/train.py" \
     --classpath "$RUN_DIR/classes:$REPO_DIR/lib/json.jar" --out "$RUN_DIR" --repo "$REPO_DIR" --java_heap "$JAVA_HEAP" \
     "${EXTRA[@]}" "$@" 2>&1 | tee "$RUN_DIR/train.log"
-exit "${PIPESTATUS[0]}"
+status=${PIPESTATUS[0]}
+
+if (( status == 0 )) && [[ "${KEEP_ALL:-0}" != 1 && -f "$RUN_DIR/latest.pkl" ]]; then
+    rm -rf "$RUN_DIR/classes" "$RUN_DIR/python"
+    find "$RUN_DIR" -maxdepth 1 -name 'ac_[0-9]*.pkl' ! -name ac_000000.pkl -delete
+    echo "cleaned up $RUN_DIR: kept latest.pkl, ac_000000.pkl (untrained), config.yaml, run_info.json, metrics, eval*.csv, replays/ and train.log (KEEP_ALL=1 keeps everything)"
+fi
+exit "$status"

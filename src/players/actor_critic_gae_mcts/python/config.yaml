@@ -1,0 +1,28 @@
+# GAE actor-critic + MCTS (opponent modelled as part of the env), two networks, against a fixed opponent (Tribes).
+# Override any key from the command line:  train.sh <run> --set alpha=5.0e-4 lam=0.95 sims=16
+
+hidden: [64, 64]        # hidden layer widths, used for both actor and critic MLPs
+gamma: 0.99             # discount per agent decision (one Tribes action, not one turn)
+alpha: 1.0e-3           # actor (theta) learning rate
+alpha_phi: 1.0e-3       # critic (phi) learning rate
+beta: 0.0               # entropy bonus weight on the actor; 0.0 = no entropy term
+lam: 0.0                # GAE lambda for the actor's advantage; 0 = one-step TD (simple actor-critic), 1 = Monte Carlo
+episodes_per_iter: 8    # games vs the opponent per gradient step
+off_policy: true        # weight the actor term by rho = min(1, pi(a)/mu(a)); false = plain on-policy loss
+
+# Tribes setup (passed to the Java EnvServer)
+tribes: [XIN_XI, IMPERIUS]   # the agent takes one of the two seats at random each game
+game_mode: SCORE             # SCORE (30 turns, higher score wins) or CAPITALS
+level_seed: -1               # -1 = a new random level every game
+opponent: random             # the fixed opponent: the other seat in training, eval AND inside the search: random | osla
+
+# MCTS (picks the agent's actions in training games; inside the search, the other tribe's turns are played by the
+# same fixed opponent, a real Tribes agent run by Java's SearchModel; osla makes every simulated turn much slower)
+sims: 50                # simulations per agent decision
+c_puct: 1.5             # weight of the actor prior in PUCT selection
+dirichlet_alpha: 0.3    # root exploration noise
+dirichlet_eps: 0.25     # share of the noise in the root priors; 0 = no noise
+temperature: 1.0        # sample from visits^(1/T) for the first temp_moves agent decisions
+temp_moves: 30          # then play the most visited action (a game has ~100-200 decisions, tic-tac-toe ~4)
+max_outcomes: 4         # distinct sampled opponent turns kept per edge (tic-tac-toe: one child per reply)
+normalize_q: true       # PUCT compares children's Q normalised to [0,1] by the node's [min, max] backed-up values (players.mcts SingleTreeNode bounds); false = raw Q as in tic-tac-toe

@@ -1,0 +1,54 @@
+# Sweep definition for slurm/train.sbatch: every tunable parameter with its default value.
+#
+# Each value is either FIXED or SWEPT:
+#   key: 0.99                         fixed: every run uses this value
+#   key: [64, 64]                     fixed too: a plain list is a list-valued setting (hidden, tribes), not a sweep
+#   key: {sweep: [0, 0.01, 0.05]}     swept: the grid takes every value
+#   key: {sweep: [...], name: b}      ... and the run directory names it b<value> (default: the key itself)
+#   key: "=other"                     tied: always the same value as key `other` (e.g. one lr for actor and critic)
+#
+# The grid is the cartesian product of all swept keys; the first swept key in this file varies slowest. Each grid
+# point is one run, named from its swept values in file order, e.g. b0.01_lam0.95_lr3e-4.
+# Write small floats as 1e-3 or 1.0e-3, either works.
+#
+# Use another file with:  SWEEP_CONFIG=path/to/my_sweep.yaml sbatch .../train.sbatch <sweep_name>
+# Options after <sweep_name> on the sbatch line are passed to every run last, so they override this file.
+
+# ---------------------------------------------------------------- model / algorithm (keys of python/config.yaml)
+config:
+  hidden: [64, 64]        # hidden layer widths of the actor and critic MLPs
+  gamma: 0.99             # discount per agent decision (one Tribes action, not one turn)
+    # sweep: [0.99, 0.995, 1.0]
+    # name: g
+  beta: 0.01              # entropy bonus weight on the actor; 0.0 = no entropy term
+    # sweep: [0, 0.01, 0.05]
+    # name: b
+  lam:                    # GAE lambda for the actor's advantage; 0 = one-step TD, 1 = Monte Carlo
+    sweep: [0, 0.9, 0.95, 1]
+    name: lam
+  alpha:                  # actor (theta) learning rate
+    sweep: [1e-3, 3e-4, 1e-4]
+    name: lr
+  alpha_phi: "=alpha"     # critic (phi) learning rate; "=alpha" ties it to the actor's
+  episodes_per_iter: 18   # games vs the opponent per gradient step
+
+  # Tribes setup (passed to the Java EnvServer)
+  tribes: [XIN_XI, IMPERIUS]   # the agent takes one of the two seats at random each game
+  game_mode: SCORE             # SCORE (30 turns, higher score wins) or CAPITALS
+  level_seed: -1               # -1 = a new random level every game
+  opponent: mixed             # opponent for training and the periodic eval: random | osla | mixed
+
+# ---------------------------------------------------------------- training run (train.py options)
+train:
+  iterations: 2000        # gradient steps
+  log_every: 10           # iterations between metrics.csv rows
+  eval_every: 100         # iterations between greedy evals (eval.csv)
+  eval_games: 200         # games per eval
+  eval_seed: 10000        # fixes the eval game list (levels, opponents, seats): the same games at every eval of
+                          # every run, whatever its seed, so win rates are comparable over training and across runs
+  seed:                   # network init + training-game seed: repeats of each config (eval games don't depend on it)
+    sweep: [0, 1, 2]
+    name: s
+  init: null              # checkpoint .pkl to start from; null = fresh networks
+  java_heap: 2g           # heap of the Java game process
+  no_plot: false          # true = don't draw metrics.png

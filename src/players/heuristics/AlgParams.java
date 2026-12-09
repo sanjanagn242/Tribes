@@ -15,7 +15,11 @@ public class AlgParams
     public final int ENTROPY_HEURISTIC = 0;
     public final int SIMPLE_HEURISTIC = 1;
     public final int DIFF_HEURISTIC = 2;
+    public final int LEARNED_VALUE_HEURISTIC = 3;   // critic U(s) of an actor-critic checkpoint (value_model)
     public int heuristic_method = SIMPLE_HEURISTIC;
+
+    // Checkpoint (.pkl) whose critic LEARNED_VALUE_HEURISTIC uses.
+    public String value_model = null;
 
     public double epsilon = 1e-6;
 
@@ -47,6 +51,8 @@ public class AlgParams
             return new TribesSimpleHeuristic(playerID, allIDs);
         else if (heuristic_method == DIFF_HEURISTIC)
             return new TribesDiffHeuristic(playerID, allIDs);
+        else if (heuristic_method == LEARNED_VALUE_HEURISTIC)
+            return new LearnedValueHeuristic(playerID, allIDs, value_model);
         return null;
     }
 

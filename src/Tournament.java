@@ -91,6 +91,8 @@ public class Tournament {
                 }
 
                 t.setPlayers(playerTypes);
+                for (int i = 0; i < nPlayers; ++i)
+                    t.participants.get(i).name = playersArray.getString(i);
                 t.setTribes(tribes);
 
                 Constants.VERBOSE = config.getBoolean("Verbose");
@@ -101,6 +103,42 @@ public class Tournament {
                 if(config.has("pMCTS Weights"))
                     weights = (JSONArray) config.get("pMCTS Weights");
                 Run.pMCTSweights = Run.getWeights(weights);
+
+                //ACGAE (actor-critic) checkpoint and greedy flag
+                if(config.has("ACGAE Model"))
+                    Run.ACGAE_MODEL = config.getString("ACGAE Model");
+                if(config.has("ACGAE Greedy"))
+                    Run.ACGAE_GREEDY = config.getBoolean("ACGAE Greedy");
+                if(config.has("ACGAE Models")) {
+                    JSONObject models = config.getJSONObject("ACGAE Models");
+                    for (String k : models.keySet())
+                        Run.ACGAE_MODELS.put(k, models.getString(k));
+                }
+
+                //ACGAE-SP (self-play actor-critic) checkpoint, greedy flag, named checkpoints
+                if(config.has("ACGAE-SP Model"))
+                    Run.ACGAESP_MODEL = config.getString("ACGAE-SP Model");
+                if(config.has("ACGAE-SP Greedy"))
+                    Run.ACGAESP_GREEDY = config.getBoolean("ACGAE-SP Greedy");
+                if(config.has("ACGAE-SP Models")) {
+                    JSONObject models = config.getJSONObject("ACGAE-SP Models");
+                    for (String k : models.keySet())
+                        Run.ACGAESP_MODELS.put(k, models.getString(k));
+                }
+
+                //AC-GAE-MCTS (actor-critic + MCTS) checkpoint, greedy flag, search on/off, simulations per decision
+                if(config.has("AC-GAE-MCTS Model"))
+                    Run.ACGAEMCTS_MODEL = config.getString("AC-GAE-MCTS Model");
+                if(config.has("AC-GAE-MCTS Greedy"))
+                    Run.ACGAEMCTS_GREEDY = config.getBoolean("AC-GAE-MCTS Greedy");
+                if(config.has("AC-GAE-MCTS Search"))
+                    Run.ACGAEMCTS_SEARCH = config.getBoolean("AC-GAE-MCTS Search");
+                if(config.has("AC-GAE-MCTS Sims"))
+                    Run.ACGAEMCTS_SIMS = config.getInt("AC-GAE-MCTS Sims");
+
+                //EMCTS-Value: checkpoint whose critic scores EMCTS's states
+                if(config.has("EMCTS Value Model"))
+                    Run.EMCTS_VALUE_MODEL = config.getString("EMCTS Value Model");
 
             } catch (Exception e) {
                 System.out.println("Malformed JSON config file: " + e);
@@ -153,6 +191,8 @@ public class Tournament {
 
 
 
+    private static final int MAX_GAME_RETRIES = 5;
+
     private void run(int repetitions, boolean shift)
     {
         int starter = 0;
@@ -165,11 +205,13 @@ public class Tournament {
             }
             System.out.println("**** Playing level with seed " + levelSeed + " ****");
 
+            int failures = 0;  // consecutive failed attempts at the current game
             for (int rep = 0; rep < repetitions; rep++) {
 
                 HashMap<Types.TRIBE, Participant> assignment = new HashMap<>();
                 int next = starter;
                 Run.PlayerType[] players = new Run.PlayerType[participants.size()];
+                String[] names = new String[participants.size()];
 
                 int playersIn = 0;
                 System.out.print("Playing with [");
@@ -178,6 +220,7 @@ public class Tournament {
                     Participant p = participants.get(next);
                     System.out.print(p.participantId + ":" + p.playerType + "(" + tribes[playersIn] + ")");
                     players[playersIn] = p.playerType;
+                    names[playersIn] = p.name;
                     assignment.put(tribes[playersIn], p);
 
                     playersIn++;
@@ -188,7 +231,7 @@ public class Tournament {
                 }
                 System.out.println("] (" + (nseed*repetitions + rep + 1) + "/" + (seeds.length*repetitions) + ")");
 
-                Game game = _prepareGame(tribes, levelSeed, players, gameMode);
+                Game game = _prepareGame(tribes, levelSeed, players, names, gameMode);
 
                 try {
                     Run.runGame(game);
@@ -199,11 +242,23 @@ public class Tournament {
                     if (shift) {
                         starter = (starter + 1) % participants.size();
                     }
+                    failures = 0;
                 }catch (Exception e)
                 {
                     e.printStackTrace();
-                    System.out.println("Error running a game, trying again.");
-                    rep--;
+                    failures++;
+                    if (failures < MAX_GAME_RETRIES) {
+                        System.out.println("Error running a game, trying again (" + failures + "/" + MAX_GAME_RETRIES + ").");
+                        rep--;
+                    } else {
+                        // Give up on this game so one crashing agent can't stall the whole tournament.
+                        System.out.println("WARNING: game failed " + failures + " times in a row, skipping it (no result recorded).");
+                        System.err.println("WARNING: skipped game " + (nseed*repetitions + rep + 1) + " after " + failures + " failures.");
+                        failures = 0;
+                        if (shift) {
+                            starter = (starter + 1) % participants.size();
+                        }
+                    }
                 }
 
             }
@@ -228,13 +283,13 @@ public class Tournament {
         return mss;
     }
 
-    private Game _prepareGame(Types.TRIBE[] tribes, long levelSeed, Run.PlayerType[] playerTypes, Types.GAME_MODE gameMode)
+    private Game _prepareGame(Types.TRIBE[] tribes, long levelSeed, Run.PlayerType[] playerTypes, String[] names, Types.GAME_MODE gameMode)
     {
         long gameSeed = System.currentTimeMillis();
 
         if(RUN_VERBOSE) System.out.println("Game seed: " + gameSeed);
 
-        ArrayList<Agent> players = getPlayers(playerTypes);
+        ArrayList<Agent> players = getPlayers(playerTypes, names);
 
         Game game = new Game();
 
@@ -249,7 +304,7 @@ public class Tournament {
         return game;
     }
 
-    private ArrayList<Agent> getPlayers(Run.PlayerType[] playerTypes)
+    private ArrayList<Agent> getPlayers(Run.PlayerType[] playerTypes, String[] names)
     {
         ArrayList<Agent> players = new ArrayList<>();
         long agentSeed = System.currentTimeMillis();
@@ -262,7 +317,7 @@ public class Tournament {
 
         for(int i = 0; i < playerTypes.length; ++i)
         {
-            Agent ag = Run.getAgent(playerTypes[i], agentSeed);
+            Agent ag = Run.getAgent(playerTypes[i], agentSeed, names[i]);
             assert ag != null;
             ag.setPlayerIDs(i, allIds);
             players.add(ag);
@@ -375,6 +430,7 @@ public class Tournament {
     {
         Run.PlayerType playerType;
         int participantId;
+        String name;  // as given in "Players" (e.g. "ACGAE:osla"); null when set up without a config
 
         Participant(Run.PlayerType playerType, int participantId)
         {

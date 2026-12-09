@@ -1,20 +1,22 @@
 {
   "Game Mode" : "Capitals",
-  "Repetitions" : 1,
+  "Repetitions" : 2,
   "Rollouts" : false,
   "Search Depth" : 20,
   "Force End" : false,
   "Population Size" : 1,
-  "Players" : ["ACMCTS", "MCTS"],
+  "Players" : ["ACGAE", "MCTS"],
   "Tribes" : ["Xin Xi", "Imperius"],
   "Shift Tribes" : true,
   "Verbose" : false,
   "Level Seeds" : [
-    "1590191438878", "1590791907337"],
+    "1590191438878", "1590791907337", "1590557911279", "1590412653018", "1590934227461"],
   "Progressive Bias" : true,
   "Pruning" : true,
   "K init mult": 0.5,
   "T mult": 2.0,
   "A mult": 1.5,
-  "B": 1.3
+  "B": 1.3,
+  "ACGAE Model": "runs/actor_critic_gae/sweep1/b0_lam0.95_lr3e-4/latest.pkl",
+  "ACGAE Greedy": true
 }

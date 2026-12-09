@@ -3,15 +3,15 @@ package players.actor_critic_gae;
 import core.TribesConfig;
 import core.actions.Action;
 import core.game.GameState;
-import players.actor_critic_mcts.encoding.ActionEncoder;
-import players.actor_critic_mcts.encoding.GraphState;
-import players.actor_critic_mcts.encoding.StateEncoder;
+import players.actor_critic_gae.encoding.ActionEncoder;
+import players.actor_critic_gae.encoding.GraphState;
+import players.actor_critic_gae.encoding.StateEncoder;
 
 import java.util.List;
 
 /**
  * Turns a Tribes state and its legal actions into the inputs of the two MLPs (python/networks.py), reusing the encoders of
- * players.actor_critic_mcts.encoding (see its README for every column).
+ * players.actor_critic_gae.encoding (see its README for every column).
  *
  *   obs(s)      = [ node features of every tile (N x 104, row by row) ; global features (80) ]
  *                 from playerID's point of view. This is the flat MLP input, like game.observation() in

@@ -1,0 +1,13 @@
+java.lang.NullPointerException: Cannot invoke "core.actors.City.getTribeId()" because "<local2>" is null
+	at core.actions.cityactions.ResourceGathering.isFeasible(ResourceGathering.java:34)
+	at core.actions.cityactions.command.ResourceGatheringCommand.execute(ResourceGatheringCommand.java:22)
+	at core.game.GameState.advance(GameState.java:318)
+	at players.emcts.EMCTSAgent.advance(EMCTSAgent.java:196)
+	at players.emcts.EMCTSAgent.eval(EMCTSAgent.java:118)
+	at players.emcts.EMCTSAgent.act(EMCTSAgent.java:74)
+	at core.game.Game.processTurn(Game.java:365)
+	at core.game.Game.tick(Game.java:285)
+	at core.game.Game.run(Game.java:261)
+	at Run.runGame(Run.java:63)
+	at Tournament.run(Tournament.java:222)
+	at Tournament.main(Tournament.java:136)

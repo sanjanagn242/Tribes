@@ -4,12 +4,14 @@ import org.json.JSONArray;
 import players.*;
 import gui.GUI;
 import gui.WindowInput;
-import players.actor_critic_mcts.ACMCTSParams;
-import players.actor_critic_mcts.ACMCTSPlayer;
 import players.actor_critic_gae.ActorCriticGAEParams;
 import players.actor_critic_gae.ActorCriticGAEPlayer;
+import players.actor_critic_gae_mcts.ActorCriticGAEMCTSParams;
+import players.actor_critic_gae_mcts.ActorCriticGAEMCTSPlayer;
 import players.emcts.EMCTSAgent;
 import players.emcts.EMCTSParams;
+import players.tbets.TBETSAgent;
+import players.tbets.TBETSParams;
 import players.heuristics.PrunePortfolioHeuristic;
 import players.mc.MCParams;
 import players.mc.MonteCarloAgent;
@@ -74,9 +76,12 @@ class Run {
         RHEA,
         OEP,
         EMCTS,
+        EMCTS_VALUE,
+        TBETS,
         PORTFOLIO_MCTS,
-        AC_MCTS,
-        AC_GAE
+        AC_GAE,
+        AC_GAE_SP,
+        AC_GAE_MCTS
     }
 
     public static double K_INIT_MULT = 0.5;
@@ -92,9 +97,39 @@ class Run {
     public static boolean MCTS_ROLLOUTS;
     public static int POP_SIZE;
 
+    // ACGAE player: checkpoint (.pkl) and greedy flag, from tournament.json ("ACGAE Model", "ACGAE Greedy").
+    // -Dtribes.acgae.model / -Dtribes.acgae.greedy on the command line take precedence.
+    public static String ACGAE_MODEL = null;
+    public static boolean ACGAE_GREEDY = true;
+    // Named ACGAE variants: player "ACGAE:<name>" loads ACGAE_MODELS.get(name), from tournament.json ("ACGAE Models":
+    // {"<name>": "<path>.pkl", ...}), so several checkpoints can play in the same tournament.
+    public static java.util.Map<String, String> ACGAE_MODELS = new java.util.HashMap<>();
+
+    // ACGAE-SP player (players.actor_critic_gae_self_play, trained by self-play): checkpoint and greedy flag, from
+    // tournament.json ("ACGAE-SP Model", "ACGAE-SP Greedy"); -Dtribes.acgaesp.model / .greedy take precedence.
+    // Named variants: player "ACGAE-SP:<name>" loads ACGAESP_MODELS.get(name) ("ACGAE-SP Models": {"<name>": "<path>.pkl"}).
+    public static String ACGAESP_MODEL = null;
+    public static boolean ACGAESP_GREEDY = true;
+    public static java.util.Map<String, String> ACGAESP_MODELS = new java.util.HashMap<>();
+
+    // AC-GAE-MCTS player: checkpoint, greedy flag, search on/off and simulations per decision, from tournament.json
+    // ("AC-GAE-MCTS Model", "AC-GAE-MCTS Greedy", "AC-GAE-MCTS Search", "AC-GAE-MCTS Sims").
+    // -Dtribes.acgaemcts.model / .greedy / .search / .sims on the command line take precedence.
+    public static String ACGAEMCTS_MODEL = null;
+    public static boolean ACGAEMCTS_GREEDY = true;
+    public static boolean ACGAEMCTS_SEARCH = true;
+    public static int ACGAEMCTS_SIMS = -1;
+
+    // EMCTS-Value player: EMCTS with the critic of this actor-critic checkpoint as its state evaluation, from
+    // tournament.json ("EMCTS Value Model"). -Dtribes.emcts.value_model on the command line takes precedence.
+    public static String EMCTS_VALUE_MODEL = null;
+
 
     static Run.PlayerType parsePlayerTypeStr(String arg) throws Exception
     {
+        if (arg.startsWith("ACGAE:")) return Run.PlayerType.AC_GAE;
+        if (arg.startsWith("ACGAE-SP:")) return Run.PlayerType.AC_GAE_SP;
+        if (arg.startsWith("EMCTS-Value:")) return Run.PlayerType.EMCTS_VALUE;
         switch(arg)
         {
             case "Human": return Run.PlayerType.HUMAN;
@@ -108,8 +143,11 @@ class Run {
             case "OEP": return Run.PlayerType.OEP;
             case "pMCTS": return Run.PlayerType.PORTFOLIO_MCTS;
             case "EMCTS": return Run.PlayerType.EMCTS;
-            case "ACMCTS": return Run.PlayerType.AC_MCTS;
+            case "EMCTS-Value": return Run.PlayerType.EMCTS_VALUE;
+            case "TBETS": return Run.PlayerType.TBETS;
             case "ACGAE": return Run.PlayerType.AC_GAE;
+            case "ACGAE-SP": return Run.PlayerType.AC_GAE_SP;
+            case "AC-GAE-MCTS": return Run.PlayerType.AC_GAE_MCTS;
         }
         throw new Exception("Error: unrecognized Player Type: " + arg);
     }
@@ -142,6 +180,57 @@ class Run {
             weights[i] = w.getDouble(i);
         }
         return weights;
+    }
+
+    /**
+     * As getAgent(playerType, agentSeed), but a player named "ACGAE:<name>" uses the checkpoint ACGAE_MODELS.get(name),
+     * "ACGAE-SP:<name>" the checkpoint ACGAESP_MODELS.get(name), and "EMCTS-Value:<name>" the critic of ACGAE_MODELS.get(name).
+     */
+    public static Agent getAgent(Run.PlayerType playerType, long agentSeed, String playerName)
+    {
+        if (playerType == PlayerType.AC_GAE && playerName != null && playerName.startsWith("ACGAE:")) {
+            String name = playerName.substring("ACGAE:".length());
+            String model = ACGAE_MODELS.get(name);
+            if (model == null)
+                throw new IllegalArgumentException("No \"ACGAE Models\" entry for player " + playerName);
+            ActorCriticGAEParams acgaeParams = new ActorCriticGAEParams();
+            acgaeParams.MODEL_PATH = model;
+            acgaeParams.GREEDY = Boolean.parseBoolean(System.getProperty("tribes.acgae.greedy", String.valueOf(ACGAE_GREEDY)));
+            return new ActorCriticGAEPlayer(agentSeed, acgaeParams);
+        }
+        if (playerType == PlayerType.AC_GAE_SP && playerName != null && playerName.startsWith("ACGAE-SP:")) {
+            String model = ACGAESP_MODELS.get(playerName.substring("ACGAE-SP:".length()));
+            if (model == null)
+                throw new IllegalArgumentException("No \"ACGAE-SP Models\" entry for player " + playerName);
+            return acgaeSelfPlay(agentSeed, model);
+        }
+        if (playerType == PlayerType.EMCTS_VALUE && playerName != null && playerName.startsWith("EMCTS-Value:")) {
+            String model = ACGAE_MODELS.get(playerName.substring("EMCTS-Value:".length()));
+            if (model == null)
+                throw new IllegalArgumentException("No \"ACGAE Models\" entry for player " + playerName);
+            return emctsValue(agentSeed, model);
+        }
+        return getAgent(playerType, agentSeed);
+    }
+
+    /** The self-play GAE actor-critic (players.actor_critic_gae_self_play) playing checkpoint `model`. Its classes have the
+     *  same simple names as players.actor_critic_gae's, hence the fully qualified names. */
+    private static Agent acgaeSelfPlay(long agentSeed, String model)
+    {
+        players.actor_critic_gae_self_play.ActorCriticGAEParams p = new players.actor_critic_gae_self_play.ActorCriticGAEParams();
+        p.MODEL_PATH = model;
+        p.GREEDY = Boolean.parseBoolean(System.getProperty("tribes.acgaesp.greedy", String.valueOf(ACGAESP_GREEDY)));
+        return new players.actor_critic_gae_self_play.ActorCriticGAEPlayer(agentSeed, p);
+    }
+
+    /** EMCTS with the standard settings, but states are scored by the critic of the actor-critic checkpoint `model`. */
+    private static Agent emctsValue(long agentSeed, String model)
+    {
+        EMCTSParams p = new EMCTSParams();
+        p.stop_type = p.STOP_FMCALLS;
+        p.heuristic_method = p.LEARNED_VALUE_HEURISTIC;
+        p.value_model = model;
+        return new EMCTSAgent(agentSeed, p);
     }
 
     public static Agent getAgent(Run.PlayerType playerType, long agentSeed)
@@ -201,22 +290,33 @@ class Run {
                 emctsParams.stop_type = emctsParams.STOP_FMCALLS;
                 emctsParams.heuristic_method = emctsParams.DIFF_HEURISTIC;
                 return new EMCTSAgent(agentSeed,emctsParams);
-            case AC_MCTS:
-                ACMCTSParams acParams = new ACMCTSParams();
-                acParams.stop_type = acParams.STOP_FMCALLS;
-                acParams.heuristic_method = acParams.DIFF_HEURISTIC;
-                acParams.PRIORITIZE_ROOT = true;
-                acParams.ROLLOUT_LENGTH = MAX_LENGTH;
-                acParams.FORCE_TURN_END = FORCE_TURN_END ? 5 : acParams.ROLLOUT_LENGTH + 1;
-                acParams.USE_PRIORS = true;      // PUCT with the network's priors (uniform for UniformNetwork)
-                acParams.USE_VALUE_NET = false;  // leaf value from DIFF heuristic; UniformNetwork's value is a constant 0
-                return new ACMCTSPlayer(agentSeed, acParams);
+            case EMCTS_VALUE:
+                // EMCTS as above, but states are scored by the critic of an actor-critic checkpoint
+                return emctsValue(agentSeed, System.getProperty("tribes.emcts.value_model", EMCTS_VALUE_MODEL));
+            case TBETS:
+                TBETSParams tbetsParams = new TBETSParams();
+                tbetsParams.stop_type = tbetsParams.STOP_FMCALLS;
+                tbetsParams.heuristic_method = tbetsParams.DIFF_HEURISTIC;
+                return new TBETSAgent(agentSeed, tbetsParams);
             case AC_GAE:
                 // GAE actor-critic; checkpoint from -Dtribes.acgae.model=<run dir>/latest.pkl (python/train.py), served by python/serve.py
                 ActorCriticGAEParams acgaeParams = new ActorCriticGAEParams();
-                acgaeParams.MODEL_PATH = System.getProperty("tribes.acgae.model");
-                acgaeParams.GREEDY = Boolean.parseBoolean(System.getProperty("tribes.acgae.greedy", "true"));
+                acgaeParams.MODEL_PATH = System.getProperty("tribes.acgae.model", ACGAE_MODEL);
+                acgaeParams.GREEDY = Boolean.parseBoolean(System.getProperty("tribes.acgae.greedy", String.valueOf(ACGAE_GREEDY)));
                 return new ActorCriticGAEPlayer(agentSeed, acgaeParams);
+            case AC_GAE_SP:
+                // Self-play GAE actor-critic; checkpoint from -Dtribes.acgaesp.model=<run dir>/latest.pkl
+                // (actor_critic_gae_self_play/python/train.py), served by actor_critic_gae_self_play/python/serve.py
+                return acgaeSelfPlay(agentSeed, System.getProperty("tribes.acgaesp.model", ACGAESP_MODEL));
+            case AC_GAE_MCTS:
+                // GAE actor-critic + MCTS; checkpoint from -Dtribes.acgaemcts.model=<run dir>/latest.pkl
+                // (actor_critic_gae_mcts/python/train.py), searched by actor_critic_gae_mcts/python/serve.py
+                ActorCriticGAEMCTSParams acgmParams = new ActorCriticGAEMCTSParams();
+                acgmParams.MODEL_PATH = System.getProperty("tribes.acgaemcts.model", ACGAEMCTS_MODEL);
+                acgmParams.GREEDY = Boolean.parseBoolean(System.getProperty("tribes.acgaemcts.greedy", String.valueOf(ACGAEMCTS_GREEDY)));
+                acgmParams.USE_SEARCH = Boolean.parseBoolean(System.getProperty("tribes.acgaemcts.search", String.valueOf(ACGAEMCTS_SEARCH)));
+                acgmParams.SIMS = Integer.parseInt(System.getProperty("tribes.acgaemcts.sims", String.valueOf(ACGAEMCTS_SIMS)));
+                return new ActorCriticGAEMCTSPlayer(agentSeed, acgmParams);
             case RHEA:
                 RHEAParams rheaParams = new RHEAParams();
                 rheaParams.stop_type = rheaParams.STOP_FMCALLS;

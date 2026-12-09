@@ -345,7 +345,10 @@ public class LevelGenerator {
         int water_ruins_count = 0;
 
 
-        while (ruins_count < ruins_number) {
+        // On some maps every candidate is rejected (all water once the water quota is full) and this loop never ended.
+        // The cap is far above what any normal map needs, so levels that generated before are unchanged.
+        int ruin_attempts = 0;
+        while (ruins_count < ruins_number && ruin_attempts++ < 100000) {
 
             // We are reusing villageMap even though it is irrelevant in this context but it has useful info for ruin placement.
             ArrayList<Integer> ruinCandidates = new ArrayList<>();

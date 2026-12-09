@@ -1,0 +1,21 @@
+# GAE actor-critic, two networks, trained by self-play (Tribes): both seats are the agent, same weights.
+# Override any key from the command line:  train.sh <run> --set alpha=5.0e-4 lam=0.95
+
+hidden: [64, 64]        # hidden layer widths, used for both actor and critic MLPs
+gamma: 0.99             # discount per agent decision (one Tribes action, not one turn)
+alpha: 1.0e-3           # actor (theta) learning rate
+alpha_phi: 1.0e-3       # critic (phi) learning rate
+beta: 0.0               # entropy bonus weight on the actor; 0.0 = no entropy term
+lam: 0.0                # GAE lambda for the actor's advantage; 0 = one-step TD (simple actor-critic), 1 = Monte Carlo
+episodes_per_iter: 8    # self-play games per gradient step (each gives 2 trajectories, one per seat)
+
+# Tribes setup (passed to the Java EnvServer)
+tribes: [XIN_XI, IMPERIUS]   # the agent plays both seats in training; in the eval it takes one, alternating
+game_mode: SCORE             # SCORE (30 turns, higher score wins) or CAPITALS
+level_seed: -1               # -1 = a new random level every game
+opponent: random             # the fixed opponent of the periodic eval ONLY (training is self-play): random | osla | mcts | mixed (random/osla 50/50 per game)
+                             # | acgae:<name> (the players.actor_critic_gae checkpoint acgae_models[<name>], greedy, like "ACGAE:<name>" in a tournament)
+acgae_models:                # checkpoints for opponent: acgae:<name> (the "ACGAE Models" of round_robin_100.json)
+  random: /storage/scratch1/6/snayak89/Tribes/runs/actor_critic_gae/sweep_random_phase1/lam0_lr1e-3_s2/latest.pkl
+  osla: /storage/scratch1/6/snayak89/Tribes/runs/actor_critic_gae/sweep_osla_phase1/lam1_lr1e-4_s1/latest.pkl
+  mixed: /storage/scratch1/6/snayak89/Tribes/runs/actor_critic_gae/sweep_mixed_phase1/lam1_lr1e-4_s2/latest.pkl

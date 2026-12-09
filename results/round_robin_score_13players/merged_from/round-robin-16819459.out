@@ -1,0 +1,111 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-08-2026 13:22:47
+Job ID:    16819459
+User ID:   snayak89
+Account:   gts-mhale30
+Job name:  round-robin
+Partition: cpu-gnr
+QOS:       inferno
+---------------------------------------
+=== round robin, config round_robin_13players.json, job 16819459 on atl1-1-03-018-20-0.pace.gatech.edu, Tue Dec  8 01:22:47 PM EST 2026
+repo: /storage/scratch1/6/snayak89/Tribes (9fdde7f)   args: --with ACGAE-SP:selfplay
+Compiling...
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Players: ['EMCTS', 'MCTS', 'RHEA', 'pMCTS', 'OEP', 'OSLA', 'TBETS', 'ACGAE:random', 'ACGAE:osla', 'Random', 'EMCTS-Value', 'ACGAE:mixed', 'ACGAE-SP:selfplay']
+12 pairs x 100 games each, tribes ['Xin Xi', 'Imperius']
+Output: /storage/scratch1/6/snayak89/Tribes/results/round_robin_20261208_132634
+
+[start] RHEA vs ACGAE-SP:selfplay
+[start] ACGAE:osla vs ACGAE-SP:selfplay
+[start] ACGAE:mixed vs ACGAE-SP:selfplay
+[start] pMCTS vs ACGAE-SP:selfplay
+[start] TBETS vs ACGAE-SP:selfplay
+[start] MCTS vs ACGAE-SP:selfplay
+[start] EMCTS-Value vs ACGAE-SP:selfplay
+[start] Random vs ACGAE-SP:selfplay
+[start] OSLA vs ACGAE-SP:selfplay
+[start] ACGAE:random vs ACGAE-SP:selfplay
+[start] OEP vs ACGAE-SP:selfplay
+[start] EMCTS vs ACGAE-SP:selfplay
+[done ] Random vs ACGAE-SP:selfplay: ok in 182s -> Random 0/100, ACGAE-SP:selfplay 100/100
+[done ] OSLA vs ACGAE-SP:selfplay: ok in 185s -> OSLA 5/100, ACGAE-SP:selfplay 95/100
+[done ] ACGAE:mixed vs ACGAE-SP:selfplay: ok in 215s -> ACGAE:mixed 21/100, ACGAE-SP:selfplay 79/100
+[done ] ACGAE:random vs ACGAE-SP:selfplay: ok in 232s -> ACGAE:random 13/100, ACGAE-SP:selfplay 87/100
+[done ] ACGAE:osla vs ACGAE-SP:selfplay: ok in 266s -> ACGAE:osla 42/100, ACGAE-SP:selfplay 58/100
+[done ] MCTS vs ACGAE-SP:selfplay: ok in 678s -> MCTS 16/100, ACGAE-SP:selfplay 84/100
+[done ] RHEA vs ACGAE-SP:selfplay: ok in 1016s -> RHEA 23/100, ACGAE-SP:selfplay 77/100
+[done ] EMCTS vs ACGAE-SP:selfplay: ok in 1432s -> EMCTS 3/100, ACGAE-SP:selfplay 97/100
+[done ] EMCTS-Value vs ACGAE-SP:selfplay: ok in 1733s -> EMCTS-Value 2/100, ACGAE-SP:selfplay 98/100
+[done ] OEP vs ACGAE-SP:selfplay: ok in 1783s -> OEP 6/100, ACGAE-SP:selfplay 94/100
+[done ] TBETS vs ACGAE-SP:selfplay: ok in 2850s -> TBETS 47/100, ACGAE-SP:selfplay 53/100
+[done ] pMCTS vs ACGAE-SP:selfplay: ok in 5459s -> pMCTS 38/100, ACGAE-SP:selfplay 62/100
+
+Win rate of ROW player against COLUMN player (wins/games):
+
+                   EMCTS              MCTS               RHEA               pMCTS              OEP                OSLA               TBETS              ACGAE:random       ACGAE:osla         Random             EMCTS-Value        ACGAE:mixed        ACGAE-SP:selfplay  
+EMCTS              -                                                                                                                                                                                                                                   3% (3/100)         
+MCTS                                  -                                                                                                                                                                                                                16% (16/100)       
+RHEA                                                     -                                                                                                                                                                                             23% (23/100)       
+pMCTS                                                                       -                                                                                                                                                                          38% (38/100)       
+OEP                                                                                            -                                                                                                                                                       6% (6/100)         
+OSLA                                                                                                              -                                                                                                                                    5% (5/100)         
+TBETS                                                                                                                                -                                                                                                                 47% (47/100)       
+ACGAE:random                                                                                                                                            -                                                                                              13% (13/100)       
+ACGAE:osla                                                                                                                                                                 -                                                                           42% (42/100)       
+Random                                                                                                                                                                                        -                                                        0% (0/100)         
+EMCTS-Value                                                                                                                                                                                                      -                                     2% (2/100)         
+ACGAE:mixed                                                                                                                                                                                                                         -                  21% (21/100)       
+ACGAE-SP:selfplay  97% (97/100)       84% (84/100)       77% (77/100)       62% (62/100)       94% (94/100)       95% (95/100)       53% (53/100)       87% (87/100)       58% (58/100)       100% (100/100)     98% (98/100)       79% (79/100)       -                  
+
+Overall (sorted by win rate):
+Player                 Wins   Games    Win %   Avg score  Avg rounds
+ACGAE-SP:selfplay       984    1200    82.0%      6438.6        24.6
+TBETS                    47     100    47.0%      5735.9        28.4
+ACGAE:osla               42     100    42.0%      6308.6        27.1
+pMCTS                    38     100    38.0%      5715.9        28.6
+RHEA                     23     100    23.0%      4299.8        24.2
+ACGAE:mixed              21     100    21.0%      5146.2        21.3
+MCTS                     16     100    16.0%      3925.6        27.4
+ACGAE:random             13     100    13.0%      4612.1        22.5
+OEP                       6     100     6.0%      2118.7        25.4
+OSLA                      5     100     5.0%      1658.0        24.2
+EMCTS                     3     100     3.0%      1842.0        25.0
+EMCTS-Value               2     100     2.0%      1033.2        21.1
+Random                    0     100     0.0%       822.5        20.7
+
+Games, rounds (turns per game) and time per pair:
+Pair                             Games Avg rounds   Min   Max    Total   Time
+EMCTS vs ACGAE-SP:selfplay         100       25.0    10    31     2497   23m 52s
+MCTS vs ACGAE-SP:selfplay          100       27.4    12    31     2738   11m 18s
+RHEA vs ACGAE-SP:selfplay          100       24.2     7    31     2420   16m 56s
+pMCTS vs ACGAE-SP:selfplay         100       28.6    12    31     2857   1h 30m 59s
+OEP vs ACGAE-SP:selfplay           100       25.4    11    31     2537   29m 43s
+OSLA vs ACGAE-SP:selfplay          100       24.2    10    31     2416   3m 05s
+TBETS vs ACGAE-SP:selfplay         100       28.4     6    31     2837   47m 30s
+ACGAE:random vs ACGAE-SP:selfplay   100       22.5    11    31     2253   3m 52s
+ACGAE:osla vs ACGAE-SP:selfplay    100       27.1    13    31     2714   4m 26s
+Random vs ACGAE-SP:selfplay        100       20.7     7    31     2074   3m 02s
+EMCTS-Value vs ACGAE-SP:selfplay   100       21.1     6    31     2106   28m 53s
+ACGAE:mixed vs ACGAE-SP:selfplay   100       21.3     7    31     2131   3m 35s
+
+Total games: 1200, total rounds: 29580, avg rounds/game: 24.6
+
+Started:  2026-12-08 13:26:34
+Finished: 2026-12-08 14:57:33
+Total wall time: 1h 31m 00s (12 pairs, --jobs 12)
+
+Saved to /storage/scratch1/6/snayak89/Tribes/results/round_robin_20261208_132634
+=== done, Tue Dec  8 02:57:33 PM EST 2026
+---------------------------------------
+Begin Slurm Epilog: Dec-08-2026 14:57:34
+Job ID:        16819459
+User ID:       snayak89
+Account:       gts-mhale30
+Job name:      round-robin
+Resources:     cpu=12,mem=32G,node=1
+Rsrc Used:     cput=18:58:12,vmem=0,walltime=01:34:51,mem=17125432K,energy_used=0
+Partition:     cpu-gnr
+QOS:           inferno
+Nodes:         atl1-1-03-018-20-0
+---------------------------------------

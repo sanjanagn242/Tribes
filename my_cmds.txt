@@ -167,3 +167,40 @@ src/players/actor_critic_gae/local/train.sh gae_more --set lam=0.95 --init runs/
 # play a trained model in tournaments ("ACGAE" in tournament.json); the player runs python/serve.py
 TRIBES_PYTHON=/storage/scratch1/6/snayak89/tic-tac-toe/venv/bin/python \
 java -Dtribes.acgae.model=runs/actor_critic_gae/simple_ac/latest.pkl -cp out:lib/json.jar Tournament tournament.json
+
+# ===============================================================
+# 8. Pairwise round robin (round_robin.py)
+#    every pair of "Players" in the config plays its own 1v1 Tournament
+#    with the config's settings; games per pair = #"Level Seeds" x "Repetitions"
+#    ("Shift Tribes": true swaps seats every game, so use an even Repetitions)
+#    output: results/round_robin_<timestamp>/  (summary.txt = win-rate matrix,
+#            totals, rounds and time per pair; summary.csv; per-pair .json/.out/.err)
+# ===============================================================
+# locally (runs from out/; --compile recompiles src/ into out/ first)
+python3 round_robin.py                                   # tournament.json, 4 pairs at a time
+python3 round_robin.py round_robin_100.json --compile --jobs 10
+python3 round_robin.py --players MCTS EMCTS RHEA         # only these players (overrides "Players")
+python3 round_robin.py --players MCTS "Rule Based" --jobs 1
+
+# on the cluster: one 12-CPU node, every pair in parallel, recompiles src/ first
+# round_robin_100.json = EMCTS MCTS RHEA pMCTS OEP, 50 seeds x 2 reps = 100 games/pair (~6 h)
+sbatch round_robin.sbatch round_robin_100.json
+sbatch round_robin.sbatch round_robin_100.json --players MCTS RHEA OEP
+sbatch round_robin.sbatch tournament.json
+JOBS=4 sbatch round_robin.sbatch round_robin_100.json    # fewer pairs at once
+
+# progress / results / cancel
+squeue -u $USER
+tail -f results/slurm_logs/round-robin-<jobid>.out       # [start]/[done] line per pair
+ls -t results/ | head                                    # newest round_robin_<timestamp>/
+grep -c "Game Results" results/round_robin_<timestamp>/*.out   # games finished per pair
+cat results/round_robin_<timestamp>/summary.txt          # written once every pair is done
+cat results/round_robin_<timestamp>/progress.txt         # wins/games so far, rewritten every 5 min (--progress-every MIN)
+# progress.txt for a run started before --progress-every existed (exits when summary.txt appears):
+sbatch -J rr-progress -A gts-mhale30 -q inferno -p cpu-gnr -c 1 --mem=1G -t 24:00:00 -o results/slurm_logs/%x-%j.out \
+  --wrap "python3 -u round_robin.py --watch results/round_robin_<timestamp> --progress-every 5"
+scancel <jobid>                                          # then rm -rf the partial results dir
+
+
+# cmd to check wait time of a100
+sbatch --test-only -A gts-mhale30 -q inferno -p gpu-a100 --gres=gpu:a100:1 -c 4 --mem=16G -t 4:00:00 --wrap=true

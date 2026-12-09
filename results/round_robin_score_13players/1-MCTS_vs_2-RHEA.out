@@ -1,0 +1,953 @@
+**** Playing level with seed 1594154097660 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (1/100)
+Game seed: 1796677343762
+Agents random seed: 1796677343763
+Level seed: 1594154097660
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8530 points; #tech: 24, #cities: 1, production: 13
+Diplomacy - #wars: 5, #stars sent: 60
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7670 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 2, #stars sent: 30
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (2/100)
+Game seed: 1796677362062
+Agents random seed: 1796677362062
+Level seed: 1594154097660
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10663 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 1, #stars sent: 13
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6141 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 3, #stars sent: 26
+**** Playing level with seed 1590639480276 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (3/100)
+Game seed: 1796677376559
+Agents random seed: 1796677376559
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9715 points; #tech: 24, #cities: 2, production: 19
+Diplomacy - #wars: 7, #stars sent: 30
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7217 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 5, #stars sent: 32
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (4/100)
+Game seed: 1796677393005
+Agents random seed: 1796677393005
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 7840 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 3, #stars sent: 5
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 3485 points; #tech: 14, #cities: 3, production: 11
+Diplomacy - #wars: 4, #stars sent: 25
+**** Playing level with seed 1590829617218 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (5/100)
+Game seed: 1796677403640
+Agents random seed: 1796677403640
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 10148 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 6, #stars sent: 48
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7738 points; #tech: 24, #cities: 2, production: 11
+Diplomacy - #wars: 6, #stars sent: 73
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (6/100)
+Game seed: 1796677418104
+Agents random seed: 1796677418104
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 7189 points; #tech: 24, #cities: 2, production: 10
+Diplomacy - #wars: 3, #stars sent: 24
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 5428 points; #tech: 19, #cities: 3, production: 14
+Diplomacy - #wars: 7, #stars sent: 18
+**** Playing level with seed 1593989175941 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (7/100)
+Game seed: 1796677436588
+Agents random seed: 1796677436589
+Level seed: 1593989175941
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9198 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 5, #stars sent: 28
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 2149 points; #tech: 9, #cities: 1, production: 4
+Diplomacy - #wars: 8, #stars sent: 19
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (8/100)
+Game seed: 1796677454278
+Agents random seed: 1796677454278
+Level seed: 1593989175941
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8742 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 1, #stars sent: 57
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 8093 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 2, #stars sent: 43
+**** Playing level with seed 1590986040103 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (9/100)
+Game seed: 1796677475366
+Agents random seed: 1796677475366
+Level seed: 1590986040103
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9864 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 3, #stars sent: 39
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 9175 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 6, #stars sent: 55
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (10/100)
+Game seed: 1796677516350
+Agents random seed: 1796677516350
+Level seed: 1590986040103
+16; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 3951 points; #tech: 16, #cities: 2, production: 9
+Diplomacy - #wars: 1, #stars sent: 1
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 710 points; #tech: 5, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 10
+**** Playing level with seed 1593807983881 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (11/100)
+Game seed: 1796677517791
+Agents random seed: 1796677517791
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7902 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 2, #stars sent: 27
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 6057 points; #tech: 17, #cities: 3, production: 17
+Diplomacy - #wars: 17, #stars sent: 22
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (12/100)
+Game seed: 1796677539867
+Agents random seed: 1796677539867
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8614 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 19
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7232 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 15, #stars sent: 37
+**** Playing level with seed 1597849766004 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (13/100)
+Game seed: 1796677559756
+Agents random seed: 1796677559756
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8930 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 9, #stars sent: 30
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 6156 points; #tech: 18, #cities: 3, production: 16
+Diplomacy - #wars: 6, #stars sent: 26
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (14/100)
+Game seed: 1796677586013
+Agents random seed: 1796677586013
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 7642 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 6, #stars sent: 62
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6442 points; #tech: 19, #cities: 2, production: 21
+Diplomacy - #wars: 15, #stars sent: 42
+**** Playing level with seed 1593614431600 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (15/100)
+Game seed: 1796677607418
+Agents random seed: 1796677607418
+Level seed: 1593614431600
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6832 points; #tech: 19, #cities: 4, production: 20
+Diplomacy - #wars: 2, #stars sent: 17
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 1827 points; #tech: 9, #cities: 1, production: 4
+Diplomacy - #wars: 3, #stars sent: 62
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (16/100)
+Game seed: 1796677636816
+Agents random seed: 1796677636816
+Level seed: 1593614431600
+22; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9135 points; #tech: 24, #cities: 4, production: 23
+Diplomacy - #wars: 3, #stars sent: 5
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 728 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 4, #stars sent: 28
+**** Playing level with seed 1594710318123 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (17/100)
+Game seed: 1796677655018
+Agents random seed: 1796677655018
+Level seed: 1594710318123
+30; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 5309 points; #tech: 17, #cities: 4, production: 15
+Diplomacy - #wars: 5, #stars sent: 14
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 3024 points; #tech: 15, #cities: 0, production: 0
+Diplomacy - #wars: 2, #stars sent: 24
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (18/100)
+Game seed: 1796677664920
+Agents random seed: 1796677664920
+Level seed: 1594710318123
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 10194 points; #tech: 24, #cities: 3, production: 34
+Diplomacy - #wars: 1, #stars sent: 39
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 9808 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 1, #stars sent: 68
+**** Playing level with seed 1593358943629 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (19/100)
+Game seed: 1796677711655
+Agents random seed: 1796677711655
+Level seed: 1593358943629
+22; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 6226 points; #tech: 18, #cities: 4, production: 19
+Diplomacy - #wars: 2, #stars sent: 6
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 1532 points; #tech: 9, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 17
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (20/100)
+Game seed: 1796677724028
+Agents random seed: 1796677724028
+Level seed: 1593358943629
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9459 points; #tech: 24, #cities: 4, production: 24
+Diplomacy - #wars: 4, #stars sent: 24
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 4143 points; #tech: 14, #cities: 1, production: 7
+Diplomacy - #wars: 16, #stars sent: 23
+**** Playing level with seed 1595377263536 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (21/100)
+Game seed: 1796677763478
+Agents random seed: 1796677763478
+Level seed: 1595377263536
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8054 points; #tech: 23, #cities: 3, production: 18
+Diplomacy - #wars: 2, #stars sent: 9
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 1712 points; #tech: 9, #cities: 1, production: 4
+Diplomacy - #wars: 4, #stars sent: 52
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (22/100)
+Game seed: 1796677797875
+Agents random seed: 1796677797875
+Level seed: 1595377263536
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8895 points; #tech: 24, #cities: 3, production: 19
+Diplomacy - #wars: 6, #stars sent: 45
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 2603 points; #tech: 13, #cities: 1, production: 6
+Diplomacy - #wars: 4, #stars sent: 13
+**** Playing level with seed 1598251660168 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (23/100)
+Game seed: 1796677819316
+Agents random seed: 1796677819316
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 6587 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 11, #stars sent: 22
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4046 points; #tech: 18, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 21
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (24/100)
+Game seed: 1796677826186
+Agents random seed: 1796677826186
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8334 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 6, #stars sent: 54
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7633 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 11, #stars sent: 68
+**** Playing level with seed 1592517521870 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (25/100)
+Game seed: 1796677842542
+Agents random seed: 1796677842542
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8277 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 9, #stars sent: 32
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8239 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 5, #stars sent: 24
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (26/100)
+Game seed: 1796677858532
+Agents random seed: 1796677858532
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9380 points; #tech: 24, #cities: 1, production: 14
+Diplomacy - #wars: 2, #stars sent: 70
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 6906 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 14, #stars sent: 106
+**** Playing level with seed 1596490337592 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (27/100)
+Game seed: 1796677882724
+Agents random seed: 1796677882724
+Level seed: 1596490337592
+25; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9280 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 7, #stars sent: 25
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 2752 points; #tech: 14, #cities: 0, production: 0
+Diplomacy - #wars: 2, #stars sent: 17
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (28/100)
+Game seed: 1796677895612
+Agents random seed: 1796677895612
+Level seed: 1596490337592
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9826 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 5, #stars sent: 26
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 8696 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 6, #stars sent: 61
+**** Playing level with seed 1596659473712 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (29/100)
+Game seed: 1796677926358
+Agents random seed: 1796677926358
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 7625 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 11, #stars sent: 40
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5228 points; #tech: 19, #cities: 2, production: 9
+Diplomacy - #wars: 3, #stars sent: 33
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (30/100)
+Game seed: 1796677942248
+Agents random seed: 1796677942248
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8269 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 6, #stars sent: 34
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 2955 points; #tech: 10, #cities: 2, production: 7
+Diplomacy - #wars: 8, #stars sent: 20
+**** Playing level with seed 1598708184280 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (31/100)
+Game seed: 1796677957386
+Agents random seed: 1796677957386
+Level seed: 1598708184280
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9107 points; #tech: 24, #cities: 4, production: 21
+Diplomacy - #wars: 6, #stars sent: 67
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8918 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 2, #stars sent: 58
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (32/100)
+Game seed: 1796677995022
+Agents random seed: 1796677995022
+Level seed: 1598708184280
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9130 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 4, #stars sent: 50
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 8132 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 1, #stars sent: 37
+**** Playing level with seed 1597433709108 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (33/100)
+Game seed: 1796678016319
+Agents random seed: 1796678016319
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8831 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 7, #stars sent: 86
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 8294 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 13, #stars sent: 34
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (34/100)
+Game seed: 1796678048031
+Agents random seed: 1796678048031
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8064 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 6, #stars sent: 39
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7745 points; #tech: 24, #cities: 2, production: 11
+Diplomacy - #wars: 8, #stars sent: 55
+**** Playing level with seed 1593710420615 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (35/100)
+Game seed: 1796678061978
+Agents random seed: 1796678061978
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 10450 points; #tech: 24, #cities: 3, production: 25
+Diplomacy - #wars: 6, #stars sent: 50
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8349 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 4, #stars sent: 34
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (36/100)
+Game seed: 1796678105044
+Agents random seed: 1796678105044
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8600 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 3, #stars sent: 25
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7672 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 1, #stars sent: 27
+**** Playing level with seed 1598112505319 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (37/100)
+Game seed: 1796678114671
+Agents random seed: 1796678114671
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 6325 points; #tech: 21, #cities: 2, production: 14
+Diplomacy - #wars: 5, #stars sent: 5
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4424 points; #tech: 20, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 24
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (38/100)
+Game seed: 1796678121864
+Agents random seed: 1796678121864
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8892 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 2, #stars sent: 32
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6381 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 16
+**** Playing level with seed 1594443185525 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (39/100)
+Game seed: 1796678136554
+Agents random seed: 1796678136554
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8528 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 2, #stars sent: 18
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8313 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 1, #stars sent: 38
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (40/100)
+Game seed: 1796678154804
+Agents random seed: 1796678154804
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8345 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 5, #stars sent: 25
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 8182 points; #tech: 24, #cities: 2, production: 19
+Diplomacy - #wars: 10, #stars sent: 32
+**** Playing level with seed 1596965977037 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (41/100)
+Game seed: 1796678177024
+Agents random seed: 1796678177025
+Level seed: 1596965977037
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9123 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 9, #stars sent: 58
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7334 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 14, #stars sent: 69
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (42/100)
+Game seed: 1796678197539
+Agents random seed: 1796678197539
+Level seed: 1596965977037
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9003 points; #tech: 24, #cities: 1, production: 16
+Diplomacy - #wars: 6, #stars sent: 18
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 8099 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 4, #stars sent: 39
+**** Playing level with seed 1595058992003 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (43/100)
+Game seed: 1796678217174
+Agents random seed: 1796678217174
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9156 points; #tech: 24, #cities: 4, production: 24
+Diplomacy - #wars: 5, #stars sent: 46
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7875 points; #tech: 24, #cities: 2, production: 11
+Diplomacy - #wars: 1, #stars sent: 40
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (44/100)
+Game seed: 1796678250667
+Agents random seed: 1796678250667
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8905 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 7, #stars sent: 40
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 2823 points; #tech: 11, #cities: 3, production: 7
+Diplomacy - #wars: 6, #stars sent: 28
+**** Playing level with seed 1592099352364 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (45/100)
+Game seed: 1796678267327
+Agents random seed: 1796678267327
+Level seed: 1592099352364
+25; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10150 points; #tech: 24, #cities: 2, production: 25
+Diplomacy - #wars: 4, #stars sent: 30
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 6625 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 6, #stars sent: 35
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (46/100)
+Game seed: 1796678284005
+Agents random seed: 1796678284005
+Level seed: 1592099352364
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8397 points; #tech: 24, #cities: 1, production: 17
+Diplomacy - #wars: 15, #stars sent: 32
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7945 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 4, #stars sent: 70
+**** Playing level with seed 1599259700227 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (47/100)
+Game seed: 1796678299572
+Agents random seed: 1796678299572
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7582 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 3, #stars sent: 22
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 4352 points; #tech: 16, #cities: 3, production: 16
+Diplomacy - #wars: 13, #stars sent: 27
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (48/100)
+Game seed: 1796678312557
+Agents random seed: 1796678312557
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8939 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 2, #stars sent: 24
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 2951 points; #tech: 14, #cities: 1, production: 5
+Diplomacy - #wars: 13, #stars sent: 21
+**** Playing level with seed 1598422200341 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (49/100)
+Game seed: 1796678333816
+Agents random seed: 1796678333816
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 10269 points; #tech: 24, #cities: 4, production: 22
+Diplomacy - #wars: 12, #stars sent: 49
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7413 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 5, #stars sent: 58
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (50/100)
+Game seed: 1796678362971
+Agents random seed: 1796678362971
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9162 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 4, #stars sent: 22
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7531 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 10, #stars sent: 26
+**** Playing level with seed 1599978225659 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (51/100)
+Game seed: 1796678382618
+Agents random seed: 1796678382618
+Level seed: 1599978225659
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6586 points; #tech: 23, #cities: 2, production: 9
+Diplomacy - #wars: 4, #stars sent: 21
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 3684 points; #tech: 11, #cities: 4, production: 17
+Diplomacy - #wars: 4, #stars sent: 39
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (52/100)
+Game seed: 1796678410893
+Agents random seed: 1796678410893
+Level seed: 1599978225659
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 7629 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 7, #stars sent: 9
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 5266 points; #tech: 15, #cities: 4, production: 16
+Diplomacy - #wars: 7, #stars sent: 26
+**** Playing level with seed 1597115785425 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (53/100)
+Game seed: 1796678432700
+Agents random seed: 1796678432700
+Level seed: 1597115785425
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8064 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 10, #stars sent: 29
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7671 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 6, #stars sent: 56
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (54/100)
+Game seed: 1796678443468
+Agents random seed: 1796678443468
+Level seed: 1597115785425
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8600 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 3, #stars sent: 25
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7787 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 5, #stars sent: 22
+**** Playing level with seed 1593733794409 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (55/100)
+Game seed: 1796678460773
+Agents random seed: 1796678460773
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 10000 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 8, #stars sent: 30
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4949 points; #tech: 20, #cities: 1, production: 5
+Diplomacy - #wars: 8, #stars sent: 29
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (56/100)
+Game seed: 1796678477712
+Agents random seed: 1796678477712
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8585 points; #tech: 24, #cities: 1, production: 20
+Diplomacy - #wars: 3, #stars sent: 55
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7999 points; #tech: 21, #cities: 3, production: 20
+Diplomacy - #wars: 1, #stars sent: 29
+**** Playing level with seed 1599492182905 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (57/100)
+Game seed: 1796678499667
+Agents random seed: 1796678499667
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9778 points; #tech: 24, #cities: 4, production: 24
+Diplomacy - #wars: 8, #stars sent: 28
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7740 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 8, #stars sent: 40
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (58/100)
+Game seed: 1796678524352
+Agents random seed: 1796678524352
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8266 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 4, #stars sent: 46
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7586 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 6, #stars sent: 21
+**** Playing level with seed 1597117626767 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (59/100)
+Game seed: 1796678540353
+Agents random seed: 1796678540353
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9059 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 7, #stars sent: 74
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 8320 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 13, #stars sent: 85
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (60/100)
+Game seed: 1796678567427
+Agents random seed: 1796678567427
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8642 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 4, #stars sent: 27
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 5291 points; #tech: 17, #cities: 1, production: 10
+Diplomacy - #wars: 11, #stars sent: 11
+**** Playing level with seed 1597097101213 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (61/100)
+Game seed: 1796678585248
+Agents random seed: 1796678585248
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9723 points; #tech: 24, #cities: 4, production: 34
+Diplomacy - #wars: 15, #stars sent: 38
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7748 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 8, #stars sent: 78
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (62/100)
+Game seed: 1796678618324
+Agents random seed: 1796678618324
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9242 points; #tech: 24, #cities: 3, production: 19
+Diplomacy - #wars: 1, #stars sent: 22
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 8217 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 12, #stars sent: 32
+**** Playing level with seed 1598005411353 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (63/100)
+Game seed: 1796678644970
+Agents random seed: 1796678644970
+Level seed: 1598005411353
+28; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 12189 points; #tech: 24, #cities: 4, production: 32
+Diplomacy - #wars: 4, #stars sent: 44
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 7034 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 3, #stars sent: 19
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (64/100)
+Game seed: 1796678664091
+Agents random seed: 1796678664092
+Level seed: 1598005411353
+30; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 12458 points; #tech: 24, #cities: 5, production: 31
+Diplomacy - #wars: 4, #stars sent: 68
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6545 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 6, #stars sent: 20
+**** Playing level with seed 1593630696162 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (65/100)
+Game seed: 1796678701309
+Agents random seed: 1796678701309
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9659 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 7, #stars sent: 69
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8311 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 7, #stars sent: 61
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (66/100)
+Game seed: 1796678724263
+Agents random seed: 1796678724263
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8921 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 4, #stars sent: 41
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7604 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 9, #stars sent: 24
+**** Playing level with seed 1599138276329 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (67/100)
+Game seed: 1796678748026
+Agents random seed: 1796678748026
+Level seed: 1599138276329
+12; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 2550 points; #tech: 9, #cities: 4, production: 10
+Diplomacy - #wars: 2, #stars sent: 0
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 1111 points; #tech: 6, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 11
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (68/100)
+Game seed: 1796678749757
+Agents random seed: 1796678749757
+Level seed: 1599138276329
+16; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 3420 points; #tech: 12, #cities: 3, production: 13
+Diplomacy - #wars: 2, #stars sent: 5
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 3214 points; #tech: 15, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 14
+**** Playing level with seed 1590195867180 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (69/100)
+Game seed: 1796678753124
+Agents random seed: 1796678753124
+Level seed: 1590195867180
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 12242 points; #tech: 24, #cities: 4, production: 32
+Diplomacy - #wars: 3, #stars sent: 22
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 7883 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 6, #stars sent: 48
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (70/100)
+Game seed: 1796678786396
+Agents random seed: 1796678786396
+Level seed: 1590195867180
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9201 points; #tech: 22, #cities: 5, production: 25
+Diplomacy - #wars: 1, #stars sent: 11
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 1135 points; #tech: 5, #cities: 1, production: 1
+Diplomacy - #wars: 4, #stars sent: 25
+**** Playing level with seed 1591349642717 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (71/100)
+Game seed: 1796678811877
+Agents random seed: 1796678811877
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8488 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 6, #stars sent: 53
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7899 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 6, #stars sent: 34
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (72/100)
+Game seed: 1796678830811
+Agents random seed: 1796678830811
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 11338 points; #tech: 24, #cities: 2, production: 28
+Diplomacy - #wars: 4, #stars sent: 93
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7646 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 9, #stars sent: 41
+**** Playing level with seed 1598927030639 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (73/100)
+Game seed: 1796678863178
+Agents random seed: 1796678863178
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9683 points; #tech: 24, #cities: 2, production: 23
+Diplomacy - #wars: 3, #stars sent: 28
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 3408 points; #tech: 16, #cities: 1, production: 4
+Diplomacy - #wars: 9, #stars sent: 43
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (74/100)
+Game seed: 1796678877226
+Agents random seed: 1796678877226
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8351 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 6, #stars sent: 21
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 5727 points; #tech: 23, #cities: 1, production: 5
+Diplomacy - #wars: 5, #stars sent: 17
+**** Playing level with seed 1599980247473 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (75/100)
+Game seed: 1796678886396
+Agents random seed: 1796678886396
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 8349 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 4, #stars sent: 64
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 6840 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 12, #stars sent: 50
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (76/100)
+Game seed: 1796678898783
+Agents random seed: 1796678898783
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8304 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 7, #stars sent: 29
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6813 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 7, #stars sent: 23
+**** Playing level with seed 1595131778569 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (77/100)
+Game seed: 1796678908054
+Agents random seed: 1796678908054
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9078 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 8, #stars sent: 33
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 6973 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 5, #stars sent: 68
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (78/100)
+Game seed: 1796678921210
+Agents random seed: 1796678921210
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9040 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 4, #stars sent: 20
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 8325 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 9, #stars sent: 40
+**** Playing level with seed 1594736556275 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (79/100)
+Game seed: 1796678936544
+Agents random seed: 1796678936544
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 7628 points; #tech: 24, #cities: 3, production: 13
+Diplomacy - #wars: 15, #stars sent: 38
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7574 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 9, #stars sent: 59
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (80/100)
+Game seed: 1796678951341
+Agents random seed: 1796678951341
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9755 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 45
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6828 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 16, #stars sent: 28
+**** Playing level with seed 1597328940727 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (81/100)
+Game seed: 1796678966221
+Agents random seed: 1796678966221
+Level seed: 1597328940727
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7191 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 2, #stars sent: 21
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 7183 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 4, #stars sent: 8
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (82/100)
+Game seed: 1796678970445
+Agents random seed: 1796678970445
+Level seed: 1597328940727
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8306 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 2, #stars sent: 31
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 6710 points; #tech: 24, #cities: 3, production: 9
+Diplomacy - #wars: 2, #stars sent: 35
+**** Playing level with seed 1592461905612 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (83/100)
+Game seed: 1796678979726
+Agents random seed: 1796678979726
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8275 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 9, #stars sent: 65
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 8237 points; #tech: 24, #cities: 1, production: 13
+Diplomacy - #wars: 12, #stars sent: 27
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (84/100)
+Game seed: 1796678992636
+Agents random seed: 1796678992636
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9014 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 4, #stars sent: 24
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 7542 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 7, #stars sent: 32
+**** Playing level with seed 1591903895779 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (85/100)
+Game seed: 1796679005668
+Agents random seed: 1796679005668
+Level seed: 1591903895779
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8125 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 2, #stars sent: 20
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 6507 points; #tech: 17, #cities: 3, production: 28
+Diplomacy - #wars: 2, #stars sent: 27
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (86/100)
+Game seed: 1796679033642
+Agents random seed: 1796679033642
+Level seed: 1591903895779
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8805 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 0, #stars sent: 30
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 5130 points; #tech: 19, #cities: 3, production: 12
+Diplomacy - #wars: 5, #stars sent: 25
+**** Playing level with seed 1599685936912 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (87/100)
+Game seed: 1796679045641
+Agents random seed: 1796679045641
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7524 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 6, #stars sent: 34
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 4771 points; #tech: 22, #cities: 1, production: 4
+Diplomacy - #wars: 7, #stars sent: 6
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (88/100)
+Game seed: 1796679049549
+Agents random seed: 1796679049549
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 9032 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 6, #stars sent: 22
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7565 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 6, #stars sent: 120
+**** Playing level with seed 1596757312789 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (89/100)
+Game seed: 1796679062593
+Agents random seed: 1796679062593
+Level seed: 1596757312789
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 9098 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 6, #stars sent: 53
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5365 points; #tech: 18, #cities: 2, production: 10
+Diplomacy - #wars: 3, #stars sent: 35
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (90/100)
+Game seed: 1796679077702
+Agents random seed: 1796679077702
+Level seed: 1596757312789
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10152 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 0, #stars sent: 37
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 3369 points; #tech: 15, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 29
+**** Playing level with seed 1591936644513 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (91/100)
+Game seed: 1796679090982
+Agents random seed: 1796679090982
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6836 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 7, #stars sent: 26
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 5677 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 6, #stars sent: 47
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (92/100)
+Game seed: 1796679097297
+Agents random seed: 1796679097297
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8324 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 5, #stars sent: 44
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 3898 points; #tech: 17, #cities: 1, production: 4
+Diplomacy - #wars: 15, #stars sent: 28
+**** Playing level with seed 1591087648004 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (93/100)
+Game seed: 1796679104757
+Agents random seed: 1796679104757
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe XIN_XI (MCTSPlayer): WIN, 12431 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 5, #stars sent: 106
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 10949 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 6, #stars sent: 104
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (94/100)
+Game seed: 1796679122607
+Agents random seed: 1796679122607
+Level seed: 1591087648004
+29; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10259 points; #tech: 24, #cities: 3, production: 25
+Diplomacy - #wars: 9, #stars sent: 34
+ #2: Tribe IMPERIUS (MCTSPlayer): LOSS, 6144 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 8, #stars sent: 29
+**** Playing level with seed 1599350180555 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (95/100)
+Game seed: 1796679133123
+Agents random seed: 1796679133123
+Level seed: 1599350180555
+21; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6624 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 14
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 6213 points; #tech: 16, #cities: 4, production: 19
+Diplomacy - #wars: 2, #stars sent: 3
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (96/100)
+Game seed: 1796679136799
+Agents random seed: 1796679136799
+Level seed: 1599350180555
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8326 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 6, #stars sent: 26
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7643 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 8, #stars sent: 48
+**** Playing level with seed 1590874505813 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (97/100)
+Game seed: 1796679147778
+Agents random seed: 1796679147778
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8260 points; #tech: 24, #cities: 1, production: 13
+Diplomacy - #wars: 2, #stars sent: 60
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 6608 points; #tech: 24, #cities: 2, production: 9
+Diplomacy - #wars: 21, #stars sent: 43
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (98/100)
+Game seed: 1796679160391
+Agents random seed: 1796679160391
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8948 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 6, #stars sent: 63
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 5416 points; #tech: 22, #cities: 2, production: 8
+Diplomacy - #wars: 6, #stars sent: 46
+**** Playing level with seed 1598688054092 ****
+Playing with [0:MCTS(XIN_XI), 1:RHEA(IMPERIUS)] (99/100)
+Game seed: 1796679172021
+Agents random seed: 1796679172021
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8933 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 5, #stars sent: 58
+ #2: Tribe XIN_XI (MCTSPlayer): LOSS, 8700 points; #tech: 24, #cities: 1, production: 13
+Diplomacy - #wars: 6, #stars sent: 75
+Playing with [1:RHEA(XIN_XI), 0:MCTS(IMPERIUS)] (100/100)
+Game seed: 1796679184810
+Agents random seed: 1796679184810
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (MCTSPlayer): WIN, 8820 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 8, #stars sent: 45
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 8039 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 3, #stars sent: 34
+--------- RESULTS ---------
+[N:100];[%:52.00];[W:52];[S:7444.57];[T:21.98];[C:1.87];[P:13.34];[D:7.16];[R:34.07];[Player:0:MCTS]
+[N:100];[%:48.00];[W:48];[S:7408.99];[T:21.73];[C:1.80];[P:12.09];[D:4.33];[R:38.94];[Player:1:RHEA]

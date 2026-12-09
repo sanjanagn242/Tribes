@@ -3,6 +3,7 @@ package players.oep;
 import core.Types;
 import core.actions.Action;
 import core.actions.cityactions.CityAction;
+import core.actions.tribeactions.EndTurn;
 import core.actions.unitactions.UnitAction;
 import core.actors.Actor;
 import core.actors.City;
@@ -120,7 +121,11 @@ public class OEPAgent extends Agent {
 
         }
         //System.out.println(numIters);
-        return  bestIndividual.returnNext();
+        // The best plan can be empty (e.g. every rollout ended the game); never hand the game a null action.
+        Action next = bestIndividual == null ? null : bestIndividual.returnNext();
+        if (next == null || !checkActionFeasibility(next, gs.copy()))
+            next = new EndTurn(getPlayerID());
+        return next;
 
 
     }
@@ -153,7 +158,7 @@ public class OEPAgent extends Agent {
                     break;
                 }
             }
-            individual.add(end);
+            if (end != null) individual.add(end);
         }
 
         Individual in = new Individual(individual);
@@ -259,7 +264,7 @@ public class OEPAgent extends Agent {
         ArrayList<Action> repairedChild = new ArrayList<>();
         boolean mutated = false;
         for(int a = 0 ;a < child.size(); a ++) {
-            if(!(gs.getActiveTribeID() == getPlayerID())){
+            if(gs.isGameOver() || !(gs.getActiveTribeID() == getPlayerID())){
                 Individual in = new Individual(repairedChild);
                 in.setGs(gs.copy());
                 return in;
@@ -267,6 +272,7 @@ public class OEPAgent extends Agent {
             int chance = m_rnd.nextInt((int)(params.MUTATION_RATE * 100));
             if((m_rnd.nextInt(100) < chance) && !mutated){
                 Action ac = mutation(gs.copy());
+                if (ac == null) break;
                 advance(gs, ac);
                 repairedChild.add(ac);
                 mutated = true;
@@ -294,7 +300,7 @@ public class OEPAgent extends Agent {
             }
         }
 
-        if(!(gs.getActiveTribeID() == getPlayerID())){
+        if(gs.isGameOver() || !(gs.getActiveTribeID() == getPlayerID())){
             Individual in = new Individual(repairedChild);
             in.setGs(gs.copy());
             return in;
@@ -308,16 +314,18 @@ public class OEPAgent extends Agent {
                 break;
             }
         }
-        repairedChild.add(end);
+        if (end != null) repairedChild.add(end);
 
         Individual in = new Individual(repairedChild);
         in.setGs(gs);
         return in;
     }
 
-    //give a random possible move as a mutation
+    //give a random possible move as a mutation; null when there is none (game over / not our turn)
     private Action mutation(GameState gs){
+        if (gs.isGameOver()) return null;
         ArrayList<Action> allAvailableActions = this.allGoodActions(gs, m_rnd);
+        if (allAvailableActions.isEmpty()) return null;
         return  allAvailableActions.get(m_rnd.nextInt(allAvailableActions.size()));
     }
 
@@ -359,8 +367,8 @@ public class OEPAgent extends Agent {
         int i = j;
         while((!gs.isGameOver() && (gs.getActiveTribeID() == getPlayerID())) && i < params.NODE_SIZE)
         {
-            ArrayList<Action> allAvailableActions = this.allGoodActions(gs.copy(), m_rnd);
-            Action ac = allAvailableActions.get(m_rnd.nextInt(allAvailableActions.size()));
+            Action ac = mutation(gs.copy());
+            if (ac == null) break;
             individual.getActions().add(ac);
             advance(gs, ac);
             i++;
@@ -376,7 +384,7 @@ public class OEPAgent extends Agent {
         ArrayList<Action> child = new ArrayList<>();
 
         for(int a = 0 ;a < individual.getActions().size(); a ++) {
-            if (!(gs.getActiveTribeID() == getPlayerID())) {
+            if (gs.isGameOver() || !(gs.getActiveTribeID() == getPlayerID())) {
                 Individual in = new Individual(child);
                 in.setGs(gs.copy());
                 return in;
@@ -384,6 +392,7 @@ public class OEPAgent extends Agent {
             int chance = m_rnd.nextInt((int) (params.MUTATION_RATE * 100));
             if ((m_rnd.nextInt(100) < chance) ) {
                 Action ac = mutation(gs.copy());
+                if (ac == null) break;
                 advance(gs, ac);
                 child.add(ac);
             }else{
@@ -392,8 +401,8 @@ public class OEPAgent extends Agent {
                     child.add(individual.getActions().get(a));
                 }
                 else{
-                    ArrayList<Action> allAvailableActions = this.allGoodActions(gs.copy(), m_rnd);
-                    Action ac = allAvailableActions.get(m_rnd.nextInt(allAvailableActions.size()));
+                    Action ac = mutation(gs.copy());
+                    if (ac == null) break;
                     advance(gs,ac);
                     child.add(ac);
                 }

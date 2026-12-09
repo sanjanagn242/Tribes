@@ -35,6 +35,8 @@ public class ActorCriticGAEParams {
     public Types.GAME_MODE GAME_MODE = Types.GAME_MODE.SCORE;
     /** Level generator seed; -1 = a new random level every game. */
     public long LEVEL_SEED = -1;
+    /** The opponent in the other seat during training/eval games: RANDOM, OSLA or MIXED (50/50 per game; see EnvServer.makeOpponent). */
+    public String OPPONENT = "RANDOM";
 
     // ---------------------------------------------------------------- overrides
 

@@ -1,0 +1,953 @@
+**** Playing level with seed 1594154097660 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (1/100)
+Game seed: 1796677343753
+Agents random seed: 1796677343754
+Level seed: 1594154097660
+29; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8857 points; #tech: 24, #cities: 4, production: 18
+Diplomacy - #wars: 7, #stars sent: 77
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 6238 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 3, #stars sent: 38
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (2/100)
+Game seed: 1796677354185
+Agents random seed: 1796677354185
+Level seed: 1594154097660
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 5718 points; #tech: 19, #cities: 3, production: 13
+Diplomacy - #wars: 13, #stars sent: 23
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4267 points; #tech: 19, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 32
+**** Playing level with seed 1590639480276 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (3/100)
+Game seed: 1796677359076
+Agents random seed: 1796677359076
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8358 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 3, #stars sent: 38
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2848 points; #tech: 13, #cities: 1, production: 4
+Diplomacy - #wars: 12, #stars sent: 68
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (4/100)
+Game seed: 1796677365449
+Agents random seed: 1796677365449
+Level seed: 1590639480276
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6056 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 21
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2959 points; #tech: 8, #cities: 4, production: 9
+Diplomacy - #wars: 19, #stars sent: 59
+**** Playing level with seed 1590829617218 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (5/100)
+Game seed: 1796677371071
+Agents random seed: 1796677371071
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10587 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 3, #stars sent: 27
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 4882 points; #tech: 19, #cities: 3, production: 11
+Diplomacy - #wars: 5, #stars sent: 12
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (6/100)
+Game seed: 1796677394742
+Agents random seed: 1796677394742
+Level seed: 1590829617218
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9423 points; #tech: 24, #cities: 4, production: 27
+Diplomacy - #wars: 1, #stars sent: 23
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 1773 points; #tech: 6, #cities: 2, production: 3
+Diplomacy - #wars: 10, #stars sent: 53
+**** Playing level with seed 1593989175941 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (7/100)
+Game seed: 1796677412860
+Agents random seed: 1796677412860
+Level seed: 1593989175941
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 6131 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 36
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 3789 points; #tech: 15, #cities: 2, production: 9
+Diplomacy - #wars: 0, #stars sent: 24
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (8/100)
+Game seed: 1796677418079
+Agents random seed: 1796677418079
+Level seed: 1593989175941
+23; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10688 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 28
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6923 points; #tech: 24, #cities: 0, production: 0
+Diplomacy - #wars: 12, #stars sent: 23
+**** Playing level with seed 1590986040103 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (9/100)
+Game seed: 1796677426619
+Agents random seed: 1796677426619
+Level seed: 1590986040103
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 11404 points; #tech: 24, #cities: 3, production: 25
+Diplomacy - #wars: 0, #stars sent: 14
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2152 points; #tech: 10, #cities: 1, production: 4
+Diplomacy - #wars: 6, #stars sent: 47
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (10/100)
+Game seed: 1796677447858
+Agents random seed: 1796677447858
+Level seed: 1590986040103
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 9399 points; #tech: 24, #cities: 4, production: 19
+Diplomacy - #wars: 3, #stars sent: 49
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7056 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 0, #stars sent: 26
+**** Playing level with seed 1593807983881 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (11/100)
+Game seed: 1796677454146
+Agents random seed: 1796677454146
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9329 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 39
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 5453 points; #tech: 22, #cities: 1, production: 6
+Diplomacy - #wars: 14, #stars sent: 28
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (12/100)
+Game seed: 1796677478260
+Agents random seed: 1796677478260
+Level seed: 1593807983881
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 10568 points; #tech: 24, #cities: 3, production: 24
+Diplomacy - #wars: 19, #stars sent: 63
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8090 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 8, #stars sent: 60
+**** Playing level with seed 1597849766004 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (13/100)
+Game seed: 1796677501743
+Agents random seed: 1796677501743
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8588 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 1, #stars sent: 68
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 5028 points; #tech: 20, #cities: 2, production: 9
+Diplomacy - #wars: 20, #stars sent: 53
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (14/100)
+Game seed: 1796677517710
+Agents random seed: 1796677517710
+Level seed: 1597849766004
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 9436 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 15, #stars sent: 46
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5346 points; #tech: 16, #cities: 2, production: 13
+Diplomacy - #wars: 3, #stars sent: 46
+**** Playing level with seed 1593614431600 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (15/100)
+Game seed: 1796677528642
+Agents random seed: 1796677528642
+Level seed: 1593614431600
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8665 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 2, #stars sent: 35
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 7923 points; #tech: 24, #cities: 4, production: 16
+Diplomacy - #wars: 6, #stars sent: 23
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (16/100)
+Game seed: 1796677543729
+Agents random seed: 1796677543730
+Level seed: 1593614431600
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 11098 points; #tech: 24, #cities: 4, production: 27
+Diplomacy - #wars: 0, #stars sent: 43
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2801 points; #tech: 13, #cities: 1, production: 4
+Diplomacy - #wars: 10, #stars sent: 36
+**** Playing level with seed 1594710318123 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (17/100)
+Game seed: 1796677595144
+Agents random seed: 1796677595144
+Level seed: 1594710318123
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 13907 points; #tech: 24, #cities: 3, production: 36
+Diplomacy - #wars: 3, #stars sent: 32
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7976 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 1, #stars sent: 31
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (18/100)
+Game seed: 1796677613942
+Agents random seed: 1796677613942
+Level seed: 1594710318123
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 12667 points; #tech: 24, #cities: 4, production: 30
+Diplomacy - #wars: 2, #stars sent: 22
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 8471 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 2, #stars sent: 96
+**** Playing level with seed 1593358943629 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (19/100)
+Game seed: 1796677652120
+Agents random seed: 1796677652120
+Level seed: 1593358943629
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 11641 points; #tech: 24, #cities: 4, production: 31
+Diplomacy - #wars: 2, #stars sent: 16
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 4031 points; #tech: 17, #cities: 1, production: 6
+Diplomacy - #wars: 6, #stars sent: 31
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (20/100)
+Game seed: 1796677690564
+Agents random seed: 1796677690564
+Level seed: 1593358943629
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7966 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 0, #stars sent: 36
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 3356 points; #tech: 11, #cities: 3, production: 8
+Diplomacy - #wars: 16, #stars sent: 36
+**** Playing level with seed 1595377263536 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (21/100)
+Game seed: 1796677702299
+Agents random seed: 1796677702300
+Level seed: 1595377263536
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 9263 points; #tech: 24, #cities: 3, production: 17
+Diplomacy - #wars: 9, #stars sent: 23
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7548 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 4, #stars sent: 43
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (22/100)
+Game seed: 1796677712021
+Agents random seed: 1796677712021
+Level seed: 1595377263536
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9738 points; #tech: 24, #cities: 3, production: 22
+Diplomacy - #wars: 1, #stars sent: 48
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7670 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 14, #stars sent: 30
+**** Playing level with seed 1598251660168 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (23/100)
+Game seed: 1796677738773
+Agents random seed: 1796677738773
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 4361 points; #tech: 19, #cities: 1, production: 5
+Diplomacy - #wars: 17, #stars sent: 36
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 3655 points; #tech: 16, #cities: 2, production: 7
+Diplomacy - #wars: 6, #stars sent: 25
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (24/100)
+Game seed: 1796677747486
+Agents random seed: 1796677747486
+Level seed: 1598251660168
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7743 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 2, #stars sent: 38
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2635 points; #tech: 9, #cities: 4, production: 7
+Diplomacy - #wars: 27, #stars sent: 60
+**** Playing level with seed 1592517521870 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (25/100)
+Game seed: 1796677756707
+Agents random seed: 1796677756707
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8915 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 2, #stars sent: 55
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 7818 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 9, #stars sent: 13
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (26/100)
+Game seed: 1796677772813
+Agents random seed: 1796677772813
+Level seed: 1592517521870
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7910 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 3, #stars sent: 25
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2557 points; #tech: 12, #cities: 1, production: 2
+Diplomacy - #wars: 28, #stars sent: 52
+**** Playing level with seed 1596490337592 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (27/100)
+Game seed: 1796677779331
+Agents random seed: 1796677779331
+Level seed: 1596490337592
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10377 points; #tech: 24, #cities: 4, production: 27
+Diplomacy - #wars: 3, #stars sent: 37
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 3224 points; #tech: 15, #cities: 1, production: 4
+Diplomacy - #wars: 21, #stars sent: 59
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (28/100)
+Game seed: 1796677808766
+Agents random seed: 1796677808766
+Level seed: 1596490337592
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 7989 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 26, #stars sent: 79
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4662 points; #tech: 20, #cities: 1, production: 5
+Diplomacy - #wars: 3, #stars sent: 32
+**** Playing level with seed 1596659473712 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (29/100)
+Game seed: 1796677814181
+Agents random seed: 1796677814181
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8183 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 4, #stars sent: 58
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6470 points; #tech: 24, #cities: 2, production: 8
+Diplomacy - #wars: 17, #stars sent: 40
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (30/100)
+Game seed: 1796677835815
+Agents random seed: 1796677835815
+Level seed: 1596659473712
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9352 points; #tech: 24, #cities: 2, production: 23
+Diplomacy - #wars: 4, #stars sent: 102
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 8651 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 20, #stars sent: 31
+**** Playing level with seed 1598708184280 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (31/100)
+Game seed: 1796677874894
+Agents random seed: 1796677874894
+Level seed: 1598708184280
+19; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 4875 points; #tech: 17, #cities: 3, production: 11
+Diplomacy - #wars: 4, #stars sent: 0
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 620 points; #tech: 4, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 10
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (32/100)
+Game seed: 1796677877340
+Agents random seed: 1796677877340
+Level seed: 1598708184280
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 9112 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 1, #stars sent: 37
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4994 points; #tech: 20, #cities: 2, production: 9
+Diplomacy - #wars: 1, #stars sent: 54
+**** Playing level with seed 1597433709108 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (33/100)
+Game seed: 1796677887594
+Agents random seed: 1796677887594
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10907 points; #tech: 24, #cities: 3, production: 23
+Diplomacy - #wars: 3, #stars sent: 17
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 7637 points; #tech: 24, #cities: 1, production: 14
+Diplomacy - #wars: 19, #stars sent: 117
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (34/100)
+Game seed: 1796677915478
+Agents random seed: 1796677915478
+Level seed: 1597433709108
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8157 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 1, #stars sent: 32
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7629 points; #tech: 24, #cities: 3, production: 14
+Diplomacy - #wars: 24, #stars sent: 44
+**** Playing level with seed 1593710420615 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (35/100)
+Game seed: 1796677929662
+Agents random seed: 1796677929662
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8504 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 9, #stars sent: 49
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 8275 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 1, #stars sent: 15
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (36/100)
+Game seed: 1796677940076
+Agents random seed: 1796677940076
+Level seed: 1593710420615
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9011 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 2, #stars sent: 36
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 3335 points; #tech: 13, #cities: 2, production: 8
+Diplomacy - #wars: 13, #stars sent: 30
+**** Playing level with seed 1598112505319 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (37/100)
+Game seed: 1796677952673
+Agents random seed: 1796677952673
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8960 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 12, #stars sent: 110
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7626 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 10, #stars sent: 111
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (38/100)
+Game seed: 1796677961683
+Agents random seed: 1796677961683
+Level seed: 1598112505319
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7410 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 2, #stars sent: 25
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7177 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 8, #stars sent: 42
+**** Playing level with seed 1594443185525 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (39/100)
+Game seed: 1796677973562
+Agents random seed: 1796677973562
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8474 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 4, #stars sent: 4
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 2820 points; #tech: 12, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 15
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (40/100)
+Game seed: 1796677985769
+Agents random seed: 1796677985769
+Level seed: 1594443185525
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7999 points; #tech: 24, #cities: 2, production: 17
+Diplomacy - #wars: 5, #stars sent: 44
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2055 points; #tech: 10, #cities: 1, production: 2
+Diplomacy - #wars: 29, #stars sent: 50
+**** Playing level with seed 1596965977037 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (41/100)
+Game seed: 1796677993276
+Agents random seed: 1796677993276
+Level seed: 1596965977037
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10142 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 3, #stars sent: 42
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6084 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 26, #stars sent: 69
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (42/100)
+Game seed: 1796678009582
+Agents random seed: 1796678009582
+Level seed: 1596965977037
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9771 points; #tech: 24, #cities: 2, production: 25
+Diplomacy - #wars: 4, #stars sent: 51
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6222 points; #tech: 24, #cities: 1, production: 4
+Diplomacy - #wars: 14, #stars sent: 47
+**** Playing level with seed 1595058992003 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (43/100)
+Game seed: 1796678026098
+Agents random seed: 1796678026098
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8561 points; #tech: 24, #cities: 3, production: 23
+Diplomacy - #wars: 3, #stars sent: 46
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6436 points; #tech: 23, #cities: 3, production: 12
+Diplomacy - #wars: 9, #stars sent: 16
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (44/100)
+Game seed: 1796678044923
+Agents random seed: 1796678044924
+Level seed: 1595058992003
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 11199 points; #tech: 24, #cities: 3, production: 27
+Diplomacy - #wars: 1, #stars sent: 19
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 1330 points; #tech: 7, #cities: 1, production: 2
+Diplomacy - #wars: 10, #stars sent: 40
+**** Playing level with seed 1592099352364 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (45/100)
+Game seed: 1796678073746
+Agents random seed: 1796678073746
+Level seed: 1592099352364
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8714 points; #tech: 24, #cities: 2, production: 19
+Diplomacy - #wars: 17, #stars sent: 89
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7873 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 12, #stars sent: 118
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (46/100)
+Game seed: 1796678087618
+Agents random seed: 1796678087618
+Level seed: 1592099352364
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8648 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 3, #stars sent: 38
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7577 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 22, #stars sent: 47
+**** Playing level with seed 1599259700227 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (47/100)
+Game seed: 1796678096953
+Agents random seed: 1796678096954
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9635 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 15
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2043 points; #tech: 10, #cities: 1, production: 4
+Diplomacy - #wars: 22, #stars sent: 73
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (48/100)
+Game seed: 1796678117073
+Agents random seed: 1796678117073
+Level seed: 1599259700227
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8268 points; #tech: 24, #cities: 1, production: 15
+Diplomacy - #wars: 1, #stars sent: 38
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2364 points; #tech: 10, #cities: 2, production: 3
+Diplomacy - #wars: 28, #stars sent: 44
+**** Playing level with seed 1598422200341 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (49/100)
+Game seed: 1796678128613
+Agents random seed: 1796678128613
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 4455 points; #tech: 13, #cities: 4, production: 15
+Diplomacy - #wars: 7, #stars sent: 25
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 3675 points; #tech: 15, #cities: 1, production: 5
+Diplomacy - #wars: 22, #stars sent: 50
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (50/100)
+Game seed: 1796678141085
+Agents random seed: 1796678141085
+Level seed: 1598422200341
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6472 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 6, #stars sent: 27
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6161 points; #tech: 17, #cities: 4, production: 18
+Diplomacy - #wars: 8, #stars sent: 11
+**** Playing level with seed 1599978225659 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (51/100)
+Game seed: 1796678147770
+Agents random seed: 1796678147770
+Level seed: 1599978225659
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 7707 points; #tech: 22, #cities: 5, production: 26
+Diplomacy - #wars: 7, #stars sent: 27
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 5139 points; #tech: 22, #cities: 1, production: 4
+Diplomacy - #wars: 5, #stars sent: 29
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (52/100)
+Game seed: 1796678171507
+Agents random seed: 1796678171507
+Level seed: 1599978225659
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10238 points; #tech: 24, #cities: 2, production: 23
+Diplomacy - #wars: 2, #stars sent: 73
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 4698 points; #tech: 17, #cities: 4, production: 12
+Diplomacy - #wars: 18, #stars sent: 43
+**** Playing level with seed 1597115785425 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (53/100)
+Game seed: 1796678194636
+Agents random seed: 1796678194636
+Level seed: 1597115785425
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9002 points; #tech: 24, #cities: 3, production: 32
+Diplomacy - #wars: 3, #stars sent: 37
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8679 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 15, #stars sent: 44
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (54/100)
+Game seed: 1796678213191
+Agents random seed: 1796678213191
+Level seed: 1597115785425
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9942 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 6, #stars sent: 42
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 8696 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 22, #stars sent: 96
+**** Playing level with seed 1593733794409 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (55/100)
+Game seed: 1796678236221
+Agents random seed: 1796678236221
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8016 points; #tech: 24, #cities: 2, production: 23
+Diplomacy - #wars: 5, #stars sent: 1
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 6217 points; #tech: 23, #cities: 2, production: 9
+Diplomacy - #wars: 3, #stars sent: 32
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (56/100)
+Game seed: 1796678242882
+Agents random seed: 1796678242882
+Level seed: 1593733794409
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 12777 points; #tech: 24, #cities: 3, production: 19
+Diplomacy - #wars: 8, #stars sent: 42
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8661 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 4, #stars sent: 61
+**** Playing level with seed 1599492182905 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (57/100)
+Game seed: 1796678259096
+Agents random seed: 1796678259096
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10337 points; #tech: 24, #cities: 3, production: 25
+Diplomacy - #wars: 2, #stars sent: 22
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2528 points; #tech: 12, #cities: 1, production: 4
+Diplomacy - #wars: 24, #stars sent: 63
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (58/100)
+Game seed: 1796678281315
+Agents random seed: 1796678281315
+Level seed: 1599492182905
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 3695 points; #tech: 17, #cities: 1, production: 4
+Diplomacy - #wars: 5, #stars sent: 40
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2452 points; #tech: 9, #cities: 3, production: 6
+Diplomacy - #wars: 25, #stars sent: 72
+**** Playing level with seed 1597117626767 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (59/100)
+Game seed: 1796678287227
+Agents random seed: 1796678287227
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10912 points; #tech: 24, #cities: 2, production: 18
+Diplomacy - #wars: 0, #stars sent: 17
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2142 points; #tech: 10, #cities: 1, production: 4
+Diplomacy - #wars: 24, #stars sent: 72
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (60/100)
+Game seed: 1796678308603
+Agents random seed: 1796678308603
+Level seed: 1597117626767
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7565 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 9, #stars sent: 95
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6470 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 20, #stars sent: 35
+**** Playing level with seed 1597097101213 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (61/100)
+Game seed: 1796678320795
+Agents random seed: 1796678320795
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10089 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 3, #stars sent: 44
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 4175 points; #tech: 18, #cities: 1, production: 5
+Diplomacy - #wars: 21, #stars sent: 45
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (62/100)
+Game seed: 1796678350478
+Agents random seed: 1796678350478
+Level seed: 1597097101213
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 10857 points; #tech: 24, #cities: 3, production: 26
+Diplomacy - #wars: 13, #stars sent: 37
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 9006 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 2, #stars sent: 66
+**** Playing level with seed 1598005411353 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (63/100)
+Game seed: 1796678373328
+Agents random seed: 1796678373328
+Level seed: 1598005411353
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8498 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 7, #stars sent: 58
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2954 points; #tech: 13, #cities: 2, production: 5
+Diplomacy - #wars: 13, #stars sent: 74
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (64/100)
+Game seed: 1796678389236
+Agents random seed: 1796678389236
+Level seed: 1598005411353
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9194 points; #tech: 24, #cities: 4, production: 20
+Diplomacy - #wars: 2, #stars sent: 9
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 762 points; #tech: 3, #cities: 1, production: 1
+Diplomacy - #wars: 15, #stars sent: 57
+**** Playing level with seed 1593630696162 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (65/100)
+Game seed: 1796678416532
+Agents random seed: 1796678416532
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9780 points; #tech: 24, #cities: 3, production: 20
+Diplomacy - #wars: 4, #stars sent: 30
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8411 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 13, #stars sent: 106
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (66/100)
+Game seed: 1796678432227
+Agents random seed: 1796678432227
+Level seed: 1593630696162
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 9076 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 13, #stars sent: 21
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5384 points; #tech: 18, #cities: 1, production: 7
+Diplomacy - #wars: 1, #stars sent: 44
+**** Playing level with seed 1599138276329 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (67/100)
+Game seed: 1796678442729
+Agents random seed: 1796678442729
+Level seed: 1599138276329
+20; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 2803 points; #tech: 10, #cities: 3, production: 13
+Diplomacy - #wars: 5, #stars sent: 23
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 2115 points; #tech: 11, #cities: 0, production: 0
+Diplomacy - #wars: 1, #stars sent: 15
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (68/100)
+Game seed: 1796678445604
+Agents random seed: 1796678445604
+Level seed: 1599138276329
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10925 points; #tech: 24, #cities: 3, production: 29
+Diplomacy - #wars: 1, #stars sent: 80
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6150 points; #tech: 24, #cities: 1, production: 3
+Diplomacy - #wars: 8, #stars sent: 50
+**** Playing level with seed 1590195867180 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (69/100)
+Game seed: 1796678462891
+Agents random seed: 1796678462891
+Level seed: 1590195867180
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10229 points; #tech: 24, #cities: 3, production: 22
+Diplomacy - #wars: 1, #stars sent: 49
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6203 points; #tech: 23, #cities: 2, production: 9
+Diplomacy - #wars: 8, #stars sent: 3
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (70/100)
+Game seed: 1796678480440
+Agents random seed: 1796678480440
+Level seed: 1590195867180
+19; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 7177 points; #tech: 24, #cities: 4, production: 17
+Diplomacy - #wars: 5, #stars sent: 2
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 1331 points; #tech: 8, #cities: 0, production: 0
+Diplomacy - #wars: 0, #stars sent: 21
+**** Playing level with seed 1591349642717 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (71/100)
+Game seed: 1796678483535
+Agents random seed: 1796678483535
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 7582 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 5, #stars sent: 52
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 7457 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 17, #stars sent: 22
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (72/100)
+Game seed: 1796678491655
+Agents random seed: 1796678491655
+Level seed: 1591349642717
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 8909 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 13, #stars sent: 109
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5450 points; #tech: 22, #cities: 2, production: 8
+Diplomacy - #wars: 6, #stars sent: 75
+**** Playing level with seed 1598927030639 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (73/100)
+Game seed: 1796678503619
+Agents random seed: 1796678503619
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8589 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 3, #stars sent: 44
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 2945 points; #tech: 13, #cities: 1, production: 4
+Diplomacy - #wars: 24, #stars sent: 75
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (74/100)
+Game seed: 1796678512026
+Agents random seed: 1796678512026
+Level seed: 1598927030639
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 7390 points; #tech: 24, #cities: 4, production: 17
+Diplomacy - #wars: 20, #stars sent: 30
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 4008 points; #tech: 18, #cities: 1, production: 4
+Diplomacy - #wars: 4, #stars sent: 33
+**** Playing level with seed 1599980247473 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (75/100)
+Game seed: 1796678516992
+Agents random seed: 1796678516992
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8302 points; #tech: 24, #cities: 2, production: 12
+Diplomacy - #wars: 3, #stars sent: 52
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 5319 points; #tech: 23, #cities: 1, production: 4
+Diplomacy - #wars: 25, #stars sent: 59
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (76/100)
+Game seed: 1796678532193
+Agents random seed: 1796678532193
+Level seed: 1599980247473
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 8765 points; #tech: 24, #cities: 4, production: 20
+Diplomacy - #wars: 11, #stars sent: 5
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 6535 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 55
+**** Playing level with seed 1595131778569 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (77/100)
+Game seed: 1796678537798
+Agents random seed: 1796678537798
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8784 points; #tech: 24, #cities: 2, production: 13
+Diplomacy - #wars: 5, #stars sent: 54
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6115 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 24, #stars sent: 75
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (78/100)
+Game seed: 1796678550629
+Agents random seed: 1796678550629
+Level seed: 1595131778569
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 7861 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 6, #stars sent: 166
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7453 points; #tech: 24, #cities: 2, production: 9
+Diplomacy - #wars: 26, #stars sent: 78
+**** Playing level with seed 1594736556275 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (79/100)
+Game seed: 1796678561792
+Agents random seed: 1796678561792
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 8627 points; #tech: 24, #cities: 3, production: 19
+Diplomacy - #wars: 3, #stars sent: 22
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 7598 points; #tech: 24, #cities: 1, production: 9
+Diplomacy - #wars: 22, #stars sent: 68
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (80/100)
+Game seed: 1796678577858
+Agents random seed: 1796678577858
+Level seed: 1594736556275
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 8077 points; #tech: 24, #cities: 3, production: 14
+Diplomacy - #wars: 18, #stars sent: 57
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 7553 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 7, #stars sent: 98
+**** Playing level with seed 1597328940727 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (81/100)
+Game seed: 1796678589912
+Agents random seed: 1796678589912
+Level seed: 1597328940727
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9892 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 1, #stars sent: 57
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8267 points; #tech: 24, #cities: 1, production: 15
+Diplomacy - #wars: 12, #stars sent: 72
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (82/100)
+Game seed: 1796678608900
+Agents random seed: 1796678608900
+Level seed: 1597328940727
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9882 points; #tech: 24, #cities: 2, production: 24
+Diplomacy - #wars: 1, #stars sent: 62
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 3508 points; #tech: 13, #cities: 2, production: 4
+Diplomacy - #wars: 3, #stars sent: 33
+**** Playing level with seed 1592461905612 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (83/100)
+Game seed: 1796678627569
+Agents random seed: 1796678627569
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9298 points; #tech: 24, #cities: 2, production: 15
+Diplomacy - #wars: 4, #stars sent: 28
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6886 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 22, #stars sent: 56
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (84/100)
+Game seed: 1796678640227
+Agents random seed: 1796678640227
+Level seed: 1592461905612
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6871 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 8, #stars sent: 36
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6675 points; #tech: 21, #cities: 4, production: 16
+Diplomacy - #wars: 13, #stars sent: 15
+**** Playing level with seed 1591903895779 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (85/100)
+Game seed: 1796678647596
+Agents random seed: 1796678647596
+Level seed: 1591903895779
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9575 points; #tech: 24, #cities: 3, production: 23
+Diplomacy - #wars: 2, #stars sent: 25
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 3405 points; #tech: 16, #cities: 1, production: 3
+Diplomacy - #wars: 4, #stars sent: 25
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (86/100)
+Game seed: 1796678670808
+Agents random seed: 1796678670808
+Level seed: 1591903895779
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10587 points; #tech: 24, #cities: 3, production: 18
+Diplomacy - #wars: 2, #stars sent: 22
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 7525 points; #tech: 24, #cities: 1, production: 12
+Diplomacy - #wars: 10, #stars sent: 20
+**** Playing level with seed 1599685936912 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (87/100)
+Game seed: 1796678684456
+Agents random seed: 1796678684456
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9254 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 7, #stars sent: 79
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8695 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 19, #stars sent: 90
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (88/100)
+Game seed: 1796678700294
+Agents random seed: 1796678700294
+Level seed: 1599685936912
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 8549 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 28, #stars sent: 109
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 8253 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 4, #stars sent: 103
+**** Playing level with seed 1596757312789 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (89/100)
+Game seed: 1796678709308
+Agents random seed: 1796678709308
+Level seed: 1596757312789
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 9631 points; #tech: 24, #cities: 3, production: 23
+Diplomacy - #wars: 0, #stars sent: 31
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 6459 points; #tech: 24, #cities: 2, production: 8
+Diplomacy - #wars: 2, #stars sent: 29
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (90/100)
+Game seed: 1796678726156
+Agents random seed: 1796678726156
+Level seed: 1596757312789
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 4557 points; #tech: 16, #cities: 2, production: 8
+Diplomacy - #wars: 1, #stars sent: 27
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 3191 points; #tech: 14, #cities: 1, production: 5
+Diplomacy - #wars: 5, #stars sent: 56
+**** Playing level with seed 1591936644513 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (91/100)
+Game seed: 1796678731797
+Agents random seed: 1796678731797
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8686 points; #tech: 24, #cities: 2, production: 16
+Diplomacy - #wars: 17, #stars sent: 101
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7325 points; #tech: 24, #cities: 1, production: 7
+Diplomacy - #wars: 3, #stars sent: 60
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (92/100)
+Game seed: 1796678735898
+Agents random seed: 1796678735898
+Level seed: 1591936644513
+31; Game Results: 
+ #1: Tribe XIN_XI (OneStepLookAheadAgent): WIN, 6490 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 27, #stars sent: 60
+ #2: Tribe IMPERIUS (RHEAAgent): LOSS, 5308 points; #tech: 21, #cities: 1, production: 5
+Diplomacy - #wars: 2, #stars sent: 33
+**** Playing level with seed 1591087648004 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (93/100)
+Game seed: 1796678738752
+Agents random seed: 1796678738752
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 10531 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 3, #stars sent: 136
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8087 points; #tech: 24, #cities: 1, production: 8
+Diplomacy - #wars: 18, #stars sent: 122
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (94/100)
+Game seed: 1796678749207
+Agents random seed: 1796678749208
+Level seed: 1591087648004
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 6657 points; #tech: 24, #cities: 1, production: 6
+Diplomacy - #wars: 1, #stars sent: 47
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6507 points; #tech: 24, #cities: 2, production: 8
+Diplomacy - #wars: 12, #stars sent: 37
+**** Playing level with seed 1599350180555 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (95/100)
+Game seed: 1796678755458
+Agents random seed: 1796678755458
+Level seed: 1599350180555
+31; Game Results: 
+ #1: Tribe XIN_XI (RHEAAgent): WIN, 11402 points; #tech: 24, #cities: 3, production: 21
+Diplomacy - #wars: 1, #stars sent: 47
+ #2: Tribe IMPERIUS (OneStepLookAheadAgent): LOSS, 8950 points; #tech: 24, #cities: 2, production: 24
+Diplomacy - #wars: 4, #stars sent: 25
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (96/100)
+Game seed: 1796678787415
+Agents random seed: 1796678787415
+Level seed: 1599350180555
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 10415 points; #tech: 24, #cities: 2, production: 20
+Diplomacy - #wars: 5, #stars sent: 185
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 10094 points; #tech: 24, #cities: 3, production: 16
+Diplomacy - #wars: 15, #stars sent: 104
+**** Playing level with seed 1590874505813 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (97/100)
+Game seed: 1796678816507
+Agents random seed: 1796678816507
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8182 points; #tech: 24, #cities: 1, production: 10
+Diplomacy - #wars: 20, #stars sent: 117
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 7626 points; #tech: 24, #cities: 2, production: 14
+Diplomacy - #wars: 3, #stars sent: 36
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (98/100)
+Game seed: 1796678827390
+Agents random seed: 1796678827390
+Level seed: 1590874505813
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 8714 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 1, #stars sent: 34
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 2504 points; #tech: 11, #cities: 1, production: 4
+Diplomacy - #wars: 27, #stars sent: 44
+**** Playing level with seed 1598688054092 ****
+Playing with [0:RHEA(XIN_XI), 1:OSLA(IMPERIUS)] (99/100)
+Game seed: 1796678838040
+Agents random seed: 1796678838040
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (OneStepLookAheadAgent): WIN, 8699 points; #tech: 24, #cities: 1, production: 11
+Diplomacy - #wars: 17, #stars sent: 69
+ #2: Tribe XIN_XI (RHEAAgent): LOSS, 8283 points; #tech: 24, #cities: 2, production: 11
+Diplomacy - #wars: 5, #stars sent: 73
+Playing with [1:OSLA(XIN_XI), 0:RHEA(IMPERIUS)] (100/100)
+Game seed: 1796678846924
+Agents random seed: 1796678846924
+Level seed: 1598688054092
+31; Game Results: 
+ #1: Tribe IMPERIUS (RHEAAgent): WIN, 9161 points; #tech: 24, #cities: 1, production: 14
+Diplomacy - #wars: 7, #stars sent: 81
+ #2: Tribe XIN_XI (OneStepLookAheadAgent): LOSS, 6105 points; #tech: 24, #cities: 1, production: 5
+Diplomacy - #wars: 18, #stars sent: 60
+--------- RESULTS ---------
+[N:100];[%:69.00];[W:69];[S:8074.98];[T:22.55];[C:1.96];[P:14.29];[D:3.08];[R:46.23];[Player:0:RHEA]
+[N:100];[%:31.00];[W:31];[S:6292.75];[T:19.99];[C:1.90];[P:10.28];[D:14.63];[R:50.20];[Player:1:OSLA]
